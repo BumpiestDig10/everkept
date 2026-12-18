@@ -1,0 +1,103 @@
+# Everkept CI (owner Q-107). Runs only in the public repository
+# BumpiestDig10/everkept; in any other copy of this file (e.g. the private
+# development repository) every job is skipped, so it uses no Actions minutes.
+#
+# - key-guard: fails if a signing key or a secrets file is tracked.
+# - check:     the same checks as on the developer's PC (app/tool/check.ps1):
+#              dart format, file lengths, flutter analyze (deprecated APIs are
+#              errors), all unit and widget tests, the discontinued-package
+#              check, then a release build (signed with the debug key: CI has
+#              no signing key) and the permission audit (exactly the allowed
+#              permissions, no INTERNET). The APK is not published.
+# - osv-scan:  OSV-Scanner checks app/pubspec.lock for known vulnerabilities.
+#
+# Third-party actions are pinned to a full commit SHA (tag in the comment).
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  key-guard:
+    name: No signing keys or secrets files
+    if: github.repository == 'BumpiestDig10/everkept'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fail if a key or secrets file is tracked
+        shell: bash
+        run: |
+          bad=$(git ls-files | grep -E -i '(\.jks|\.keystore|\.p12|\.pfx|\.pem|\.key)$|(^|/)key\.properties$|(^|/)local\.properties$|(^|/)\.env' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::These files must never be committed:"
+            echo "$bad"
+            exit 1
+          fi
+          echo "No key or secrets files are tracked."
+
+  check:
+    name: Checks, tests, release build and permission audit
+    if: github.repository == 'BumpiestDig10/everkept'
+    runs-on: windows-2025
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          channel: stable
+          flutter-version: 3.50.0
+          cache: true
+
+      - name: Show versions
+        run: |
+          flutter --version
+          java -version
+          Write-Output "ANDROID_HOME=$env:ANDROID_HOME"
+
+      - name: flutter pub get
+        run: flutter pub get
+
+      - name: tool\check.ps1 (format, file lengths, analyze, tests, discontinued packages, release build, permission audit)
+        run: powershell -ExecutionPolicy Bypass -File tool\check.ps1 -Phase 10
+
+  osv-scan:
+    name: Vulnerability scan (OSV-Scanner)
+    if: github.repository == 'BumpiestDig10/everkept'
+    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@a2b667c3c1f146327c5e3ec33cc24173895ae77e # v2.8.0
+    with:
+      scan-args: |-
+        --lockfile=./app/pubspec.lock
+      # Pull requests cannot write to the Security tab; they still fail on a
+      # vulnerability, and the details are in the job log.
+      upload-sarif: ${{ github.event_name != 'pull_request' }}
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
