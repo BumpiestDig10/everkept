@@ -1,0 +1,3791 @@
+{
+  "_meta": {
+    "description": "This file contains a serialized version of schema entities for drift.",
+    "version": "1.3.0"
+  },
+  "options": {
+    "store_date_time_values_as_text": false
+  },
+  "entities": [
+    {
+      "id": 0,
+      "references": [],
+      "type": "table",
+      "data": {
+        "name": "profiles",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "deleted_utc_ms",
+            "getter_name": "deletedUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "name",
+            "getter_name": "name",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "name_norm",
+            "getter_name": "nameNorm",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "date_of_birth",
+            "getter_name": "dateOfBirth",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "doctor_notes",
+            "getter_name": "doctorNotes",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "references": [],
+      "type": "table",
+      "data": {
+        "name": "labels",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "label_type",
+            "getter_name": "labelType",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "value",
+            "getter_name": "value",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "value_norm",
+            "getter_name": "valueNorm",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (label_type IN ('hospital', 'doctor', 'medicine_name', 'activity', 'symptom_section'))"
+        ],
+        "explicit_pk": [
+          "id"
+        ],
+        "unique_keys": [
+          [
+            "label_type",
+            "value_norm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "references": [],
+      "type": "table",
+      "data": {
+        "name": "settings",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "key",
+            "getter_name": "key",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "value",
+            "getter_name": "value",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [],
+        "explicit_pk": [
+          "key"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "references": [
+        0
+      ],
+      "type": "table",
+      "data": {
+        "name": "doctor_visits",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "start_kind",
+            "getter_name": "startKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_local_date",
+            "getter_name": "startLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_minute",
+            "getter_name": "startMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_bucket",
+            "getter_name": "startBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_tz_id",
+            "getter_name": "startTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_utc_offset_min",
+            "getter_name": "startUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_sort_utc_ms",
+            "getter_name": "startSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_kind",
+            "getter_name": "endKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_local_date",
+            "getter_name": "endLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_minute",
+            "getter_name": "endMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_bucket",
+            "getter_name": "endBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_tz_id",
+            "getter_name": "endTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_utc_offset_min",
+            "getter_name": "endUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_sort_utc_ms",
+            "getter_name": "endSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "deleted_utc_ms",
+            "getter_name": "deletedUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "profile_id",
+            "getter_name": "profileId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES profiles (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES profiles (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "profiles",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "reason_type",
+            "getter_name": "reasonType",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "reason_text",
+            "getter_name": "reasonText",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "hospital_name",
+            "getter_name": "hospitalName",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "hospital_norm",
+            "getter_name": "hospitalNorm",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "doctor_name",
+            "getter_name": "doctorName",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "doctor_norm",
+            "getter_name": "doctorNorm",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "notes",
+            "getter_name": "notes",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (reason_type IS NULL OR reason_type IN ('general_checkup', 'symptoms', 'other'))",
+          "CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL))))",
+          "CHECK ((end_kind IS NULL AND end_local_date IS NULL AND end_minute IS NULL AND end_bucket IS NULL AND end_tz_id IS NULL AND end_utc_offset_min IS NULL AND end_sort_utc_ms IS NULL) OR (end_kind IN ('approx', 'bucket', 'live', 'date_only') AND end_local_date IS NOT NULL AND end_tz_id IS NOT NULL AND end_utc_offset_min IS NOT NULL AND ((end_kind IN ('approx', 'live')) = (end_minute IS NOT NULL)) AND ((end_kind = 'bucket') = (end_bucket IS NOT NULL)) AND (end_minute IS NULL OR end_minute BETWEEN 0 AND 1439) AND (end_bucket IS NULL OR end_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((end_kind = 'date_only') = (end_sort_utc_ms IS NULL))))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "references": [
+        0
+      ],
+      "type": "table",
+      "data": {
+        "name": "symptoms",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "start_kind",
+            "getter_name": "startKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_local_date",
+            "getter_name": "startLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_minute",
+            "getter_name": "startMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_bucket",
+            "getter_name": "startBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_tz_id",
+            "getter_name": "startTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_utc_offset_min",
+            "getter_name": "startUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_sort_utc_ms",
+            "getter_name": "startSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_kind",
+            "getter_name": "endKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_local_date",
+            "getter_name": "endLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_minute",
+            "getter_name": "endMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_bucket",
+            "getter_name": "endBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_tz_id",
+            "getter_name": "endTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_utc_offset_min",
+            "getter_name": "endUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_sort_utc_ms",
+            "getter_name": "endSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "deleted_utc_ms",
+            "getter_name": "deletedUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "profile_id",
+            "getter_name": "profileId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES profiles (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES profiles (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "profiles",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "description",
+            "getter_name": "description",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "body_area",
+            "getter_name": "bodyArea",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "severity",
+            "getter_name": "severity",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "is_ongoing",
+            "getter_name": "isOngoing",
+            "moor_type": "bool",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "CHECK (\"is_ongoing\" IN (0, 1))",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "CHECK (\"is_ongoing\" IN (0, 1))"
+            },
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "notes",
+            "getter_name": "notes",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (severity IS NULL OR severity BETWEEN 1 AND 10)",
+          "CHECK (is_ongoing = 0 OR end_kind IS NULL)",
+          "CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL))))",
+          "CHECK ((end_kind IS NULL AND end_local_date IS NULL AND end_minute IS NULL AND end_bucket IS NULL AND end_tz_id IS NULL AND end_utc_offset_min IS NULL AND end_sort_utc_ms IS NULL) OR (end_kind IN ('approx', 'bucket', 'live', 'date_only') AND end_local_date IS NOT NULL AND end_tz_id IS NOT NULL AND end_utc_offset_min IS NOT NULL AND ((end_kind IN ('approx', 'live')) = (end_minute IS NOT NULL)) AND ((end_kind = 'bucket') = (end_bucket IS NOT NULL)) AND (end_minute IS NULL OR end_minute BETWEEN 0 AND 1439) AND (end_bucket IS NULL OR end_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((end_kind = 'date_only') = (end_sort_utc_ms IS NULL))))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "references": [
+        3,
+        4
+      ],
+      "type": "table",
+      "data": {
+        "name": "doctor_visit_symptoms",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "visit_id",
+            "getter_name": "visitId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES doctor_visits (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES doctor_visits (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "doctor_visits",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "symptom_id",
+            "getter_name": "symptomId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES symptoms (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES symptoms (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "symptoms",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [],
+        "explicit_pk": [
+          "visit_id",
+          "symptom_id"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "references": [
+        0,
+        3
+      ],
+      "type": "table",
+      "data": {
+        "name": "medicines",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "deleted_utc_ms",
+            "getter_name": "deletedUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "profile_id",
+            "getter_name": "profileId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES profiles (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES profiles (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "profiles",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "name",
+            "getter_name": "name",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "name_norm",
+            "getter_name": "nameNorm",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "strength",
+            "getter_name": "strength",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "form",
+            "getter_name": "form",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "dose_amount",
+            "getter_name": "doseAmount",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "is_prescribed",
+            "getter_name": "isPrescribed",
+            "moor_type": "bool",
+            "nullable": true,
+            "customConstraints": null,
+            "defaultConstraints": "CHECK (\"is_prescribed\" IN (0, 1))",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "CHECK (\"is_prescribed\" IN (0, 1))"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "prescribed_visit_id",
+            "getter_name": "prescribedVisitId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES doctor_visits (id) ON DELETE SET NULL",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES doctor_visits (id) ON DELETE SET NULL"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "doctor_visits",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "setNull"
+                }
+              }
+            ]
+          },
+          {
+            "name": "course_start_date",
+            "getter_name": "courseStartDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "course_end_date",
+            "getter_name": "courseEndDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "status",
+            "getter_name": "status",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('\\'active\\'')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "notes",
+            "getter_name": "notes",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (form IS NULL OR form IN ('tablet', 'capsule', 'syrup', 'injection', 'drops', 'inhaler', 'cream_ointment', 'powder', 'other'))",
+          "CHECK (status IN ('active', 'stopped'))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "references": [
+        6
+      ],
+      "type": "table",
+      "data": {
+        "name": "medicine_schedule_times",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "medicine_id",
+            "getter_name": "medicineId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES medicines (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES medicines (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "medicines",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "time_kind",
+            "getter_name": "timeKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "minute",
+            "getter_name": "minute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "bucket",
+            "getter_name": "bucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "food_relation",
+            "getter_name": "foodRelation",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "amount_override",
+            "getter_name": "amountOverride",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "sort_order",
+            "getter_name": "sortOrder",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (time_kind IS NULL OR time_kind IN ('approx', 'bucket'))",
+          "CHECK ((time_kind IS 'approx') = (minute IS NOT NULL))",
+          "CHECK ((time_kind IS 'bucket') = (bucket IS NOT NULL))",
+          "CHECK (minute IS NULL OR minute BETWEEN 0 AND 1439)",
+          "CHECK (bucket IS NULL OR bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night'))",
+          "CHECK (food_relation IS NULL OR food_relation IN ('before_food', 'after_food', 'empty_stomach', 'no_instruction'))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "references": [
+        0
+      ],
+      "type": "table",
+      "data": {
+        "name": "medicine_doses",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "start_kind",
+            "getter_name": "startKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_local_date",
+            "getter_name": "startLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_minute",
+            "getter_name": "startMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_bucket",
+            "getter_name": "startBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_tz_id",
+            "getter_name": "startTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_utc_offset_min",
+            "getter_name": "startUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_sort_utc_ms",
+            "getter_name": "startSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "deleted_utc_ms",
+            "getter_name": "deletedUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "profile_id",
+            "getter_name": "profileId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES profiles (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES profiles (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "profiles",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "is_substitution",
+            "getter_name": "isSubstitution",
+            "moor_type": "bool",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "CHECK (\"is_substitution\" IN (0, 1))",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "CHECK (\"is_substitution\" IN (0, 1))"
+            },
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "notes",
+            "getter_name": "notes",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL))))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "references": [
+        8,
+        6
+      ],
+      "type": "table",
+      "data": {
+        "name": "medicine_dose_items",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "dose_id",
+            "getter_name": "doseId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES medicine_doses (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES medicine_doses (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "medicine_doses",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "medicine_id",
+            "getter_name": "medicineId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES medicines (id) ON DELETE SET NULL",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES medicines (id) ON DELETE SET NULL"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "medicines",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "setNull"
+                }
+              }
+            ]
+          },
+          {
+            "name": "medicine_name_snapshot",
+            "getter_name": "medicineNameSnapshot",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "amount",
+            "getter_name": "amount",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "actual_food_relation",
+            "getter_name": "actualFoodRelation",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "is_substitute",
+            "getter_name": "isSubstitute",
+            "moor_type": "bool",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "CHECK (\"is_substitute\" IN (0, 1))",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "CHECK (\"is_substitute\" IN (0, 1))"
+            },
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "sort_order",
+            "getter_name": "sortOrder",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (actual_food_relation IS NULL OR actual_food_relation IN ('before_food', 'after_food', 'empty_stomach', 'no_instruction'))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "references": [
+        9,
+        6
+      ],
+      "type": "table",
+      "data": {
+        "name": "medicine_dose_item_replaced",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "item_id",
+            "getter_name": "itemId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES medicine_dose_items (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES medicine_dose_items (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "medicine_dose_items",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "medicine_id",
+            "getter_name": "medicineId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES medicines (id) ON DELETE SET NULL",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES medicines (id) ON DELETE SET NULL"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "medicines",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "setNull"
+                }
+              }
+            ]
+          },
+          {
+            "name": "medicine_name_snapshot",
+            "getter_name": "medicineNameSnapshot",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "sort_order",
+            "getter_name": "sortOrder",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "references": [
+        0
+      ],
+      "type": "table",
+      "data": {
+        "name": "food_entries",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "start_kind",
+            "getter_name": "startKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_local_date",
+            "getter_name": "startLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_minute",
+            "getter_name": "startMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_bucket",
+            "getter_name": "startBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_tz_id",
+            "getter_name": "startTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_utc_offset_min",
+            "getter_name": "startUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_sort_utc_ms",
+            "getter_name": "startSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_kind",
+            "getter_name": "endKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_local_date",
+            "getter_name": "endLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_minute",
+            "getter_name": "endMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_bucket",
+            "getter_name": "endBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_tz_id",
+            "getter_name": "endTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_utc_offset_min",
+            "getter_name": "endUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_sort_utc_ms",
+            "getter_name": "endSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "deleted_utc_ms",
+            "getter_name": "deletedUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "profile_id",
+            "getter_name": "profileId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES profiles (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES profiles (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "profiles",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "description",
+            "getter_name": "description",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "category",
+            "getter_name": "category",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "quantity",
+            "getter_name": "quantity",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "notes",
+            "getter_name": "notes",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (category IS NULL OR category IN ('meal', 'snack', 'drink', 'water'))",
+          "CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL))))",
+          "CHECK ((end_kind IS NULL AND end_local_date IS NULL AND end_minute IS NULL AND end_bucket IS NULL AND end_tz_id IS NULL AND end_utc_offset_min IS NULL AND end_sort_utc_ms IS NULL) OR (end_kind IN ('approx', 'bucket', 'live', 'date_only') AND end_local_date IS NOT NULL AND end_tz_id IS NOT NULL AND end_utc_offset_min IS NOT NULL AND ((end_kind IN ('approx', 'live')) = (end_minute IS NOT NULL)) AND ((end_kind = 'bucket') = (end_bucket IS NOT NULL)) AND (end_minute IS NULL OR end_minute BETWEEN 0 AND 1439) AND (end_bucket IS NULL OR end_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((end_kind = 'date_only') = (end_sort_utc_ms IS NULL))))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "references": [
+        0
+      ],
+      "type": "table",
+      "data": {
+        "name": "activities",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "start_kind",
+            "getter_name": "startKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_local_date",
+            "getter_name": "startLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_minute",
+            "getter_name": "startMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_bucket",
+            "getter_name": "startBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_tz_id",
+            "getter_name": "startTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_utc_offset_min",
+            "getter_name": "startUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_sort_utc_ms",
+            "getter_name": "startSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_kind",
+            "getter_name": "endKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_local_date",
+            "getter_name": "endLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_minute",
+            "getter_name": "endMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_bucket",
+            "getter_name": "endBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_tz_id",
+            "getter_name": "endTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_utc_offset_min",
+            "getter_name": "endUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "end_sort_utc_ms",
+            "getter_name": "endSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "deleted_utc_ms",
+            "getter_name": "deletedUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "profile_id",
+            "getter_name": "profileId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES profiles (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES profiles (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "profiles",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "activity_type",
+            "getter_name": "activityType",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "custom_name",
+            "getter_name": "customName",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "custom_name_norm",
+            "getter_name": "customNameNorm",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "is_ongoing",
+            "getter_name": "isOngoing",
+            "moor_type": "bool",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "CHECK (\"is_ongoing\" IN (0, 1))",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "CHECK (\"is_ongoing\" IN (0, 1))"
+            },
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "notes",
+            "getter_name": "notes",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (activity_type IS NULL OR activity_type IN ('wake_up', 'sleep', 'walk', 'run', 'exercise', 'yoga', 'sitting', 'bathroom', 'other'))",
+          "CHECK (is_ongoing = 0 OR end_kind IS NULL)",
+          "CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL))))",
+          "CHECK ((end_kind IS NULL AND end_local_date IS NULL AND end_minute IS NULL AND end_bucket IS NULL AND end_tz_id IS NULL AND end_utc_offset_min IS NULL AND end_sort_utc_ms IS NULL) OR (end_kind IN ('approx', 'bucket', 'live', 'date_only') AND end_local_date IS NOT NULL AND end_tz_id IS NOT NULL AND end_utc_offset_min IS NOT NULL AND ((end_kind IN ('approx', 'live')) = (end_minute IS NOT NULL)) AND ((end_kind = 'bucket') = (end_bucket IS NOT NULL)) AND (end_minute IS NULL OR end_minute BETWEEN 0 AND 1439) AND (end_bucket IS NULL OR end_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((end_kind = 'date_only') = (end_sort_utc_ms IS NULL))))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "references": [
+        4
+      ],
+      "type": "table",
+      "data": {
+        "name": "symptom_sections",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "symptom_id",
+            "getter_name": "symptomId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES symptoms (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES symptoms (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "symptoms",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "name",
+            "getter_name": "name",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "sort_order",
+            "getter_name": "sortOrder",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "references": [
+        4,
+        13
+      ],
+      "type": "table",
+      "data": {
+        "name": "symptom_entries",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "start_kind",
+            "getter_name": "startKind",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_local_date",
+            "getter_name": "startLocalDate",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_minute",
+            "getter_name": "startMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_bucket",
+            "getter_name": "startBucket",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_tz_id",
+            "getter_name": "startTzId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_utc_offset_min",
+            "getter_name": "startUtcOffsetMin",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "start_sort_utc_ms",
+            "getter_name": "startSortUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "symptom_id",
+            "getter_name": "symptomId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES symptoms (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES symptoms (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "symptoms",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "entry_kind",
+            "getter_name": "entryKind",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "section_id",
+            "getter_name": "sectionId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES symptom_sections (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES symptom_sections (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "symptom_sections",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "description",
+            "getter_name": "description",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "sort_order",
+            "getter_name": "sortOrder",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (entry_kind IN ('remedy', 'relief', 'custom'))",
+          "CHECK ((entry_kind = 'custom') = (section_id IS NOT NULL))",
+          "CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL))))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "references": [
+        0
+      ],
+      "type": "table",
+      "data": {
+        "name": "attachments",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "profile_id",
+            "getter_name": "profileId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES profiles (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES profiles (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "profiles",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "owner_type",
+            "getter_name": "ownerType",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "owner_id",
+            "getter_name": "ownerId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "label",
+            "getter_name": "label",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('\\'other\\'')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "file_name",
+            "getter_name": "fileName",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "mime_type",
+            "getter_name": "mimeType",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "size_bytes",
+            "getter_name": "sizeBytes",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "sha256_hex",
+            "getter_name": "sha256Hex",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "width_px",
+            "getter_name": "widthPx",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "height_px",
+            "getter_name": "heightPx",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "page_count",
+            "getter_name": "pageCount",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "data_missing",
+            "getter_name": "dataMissing",
+            "moor_type": "bool",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "CHECK (\"data_missing\" IN (0, 1))",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "CHECK (\"data_missing\" IN (0, 1))"
+            },
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "sort_order",
+            "getter_name": "sortOrder",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('0')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (owner_type IN ('doctor_visit', 'medicine', 'medicine_dose', 'food_entry', 'activity', 'symptom'))",
+          "CHECK (label IN ('report', 'prescription', 'medicine_strip', 'photo', 'other'))",
+          "CHECK (mime_type IN ('image/jpeg', 'image/png', 'application/pdf'))"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "references": [
+        15
+      ],
+      "type": "table",
+      "data": {
+        "name": "attachment_data",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "attachment_id",
+            "getter_name": "attachmentId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES attachments (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES attachments (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "attachments",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "bytes",
+            "getter_name": "bytes",
+            "moor_type": "blob",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [],
+        "explicit_pk": [
+          "attachment_id"
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "references": [
+        15
+      ],
+      "type": "table",
+      "data": {
+        "name": "attachment_thumbs",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "attachment_id",
+            "getter_name": "attachmentId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES attachments (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES attachments (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "attachments",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "jpeg",
+            "getter_name": "jpeg",
+            "moor_type": "blob",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [],
+        "explicit_pk": [
+          "attachment_id"
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "references": [
+        0,
+        7
+      ],
+      "type": "table",
+      "data": {
+        "name": "reminders",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "created_utc_ms",
+            "getter_name": "createdUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "updated_utc_ms",
+            "getter_name": "updatedUtcMs",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "deleted_utc_ms",
+            "getter_name": "deletedUtcMs",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "id",
+            "getter_name": "id",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "profile_id",
+            "getter_name": "profileId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES profiles (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES profiles (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "profiles",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "reminder_type",
+            "getter_name": "reminderType",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "schedule_time_id",
+            "getter_name": "scheduleTimeId",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES medicine_schedule_times (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES medicine_schedule_times (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "medicine_schedule_times",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "label",
+            "getter_name": "label",
+            "moor_type": "string",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "minute",
+            "getter_name": "minute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "window_start_minute",
+            "getter_name": "windowStartMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "window_end_minute",
+            "getter_name": "windowEndMinute",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "interval_hours",
+            "getter_name": "intervalHours",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "weekdays_mask",
+            "getter_name": "weekdaysMask",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": "const CustomExpression('127')",
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "enabled",
+            "getter_name": "enabled",
+            "moor_type": "bool",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "CHECK (\"enabled\" IN (0, 1))",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "CHECK (\"enabled\" IN (0, 1))"
+            },
+            "default_dart": "const CustomExpression('1')",
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (reminder_type IN ('medicine', 'water', 'food', 'sleep', 'exercise'))",
+          "CHECK (weekdays_mask BETWEEN 0 AND 127)"
+        ],
+        "explicit_pk": [
+          "id"
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "references": [
+        18
+      ],
+      "type": "table",
+      "data": {
+        "name": "reminder_notifications",
+        "was_declared_in_moor": false,
+        "columns": [
+          {
+            "name": "notification_id",
+            "getter_name": "notificationId",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "reminder_id",
+            "getter_name": "reminderId",
+            "moor_type": "string",
+            "nullable": false,
+            "customConstraints": null,
+            "defaultConstraints": "REFERENCES reminders (id) ON DELETE CASCADE",
+            "dialectAwareDefaultConstraints": {
+              "sqlite": "REFERENCES reminders (id) ON DELETE CASCADE"
+            },
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": [
+              {
+                "foreign_key": {
+                  "to": {
+                    "table": "reminders",
+                    "column": "id"
+                  },
+                  "initially_deferred": false,
+                  "on_update": null,
+                  "on_delete": "cascade"
+                }
+              }
+            ]
+          },
+          {
+            "name": "fire_minute",
+            "getter_name": "fireMinute",
+            "moor_type": "int",
+            "nullable": false,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          },
+          {
+            "name": "weekday",
+            "getter_name": "weekday",
+            "moor_type": "int",
+            "nullable": true,
+            "customConstraints": null,
+            "default_dart": null,
+            "default_client_dart": null,
+            "dsl_features": []
+          }
+        ],
+        "is_virtual": false,
+        "without_rowid": false,
+        "constraints": [
+          "CHECK (notification_id BETWEEN 1 AND 2147483647)"
+        ],
+        "explicit_pk": [
+          "notification_id"
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "references": [
+        3
+      ],
+      "type": "index",
+      "data": {
+        "on": 3,
+        "name": "idx_doctor_visits_start",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "start_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "references": [
+        3
+      ],
+      "type": "index",
+      "data": {
+        "on": 3,
+        "name": "idx_doctor_visits_end",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "end_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "references": [
+        3
+      ],
+      "type": "index",
+      "data": {
+        "on": 3,
+        "name": "idx_doctor_visits_created",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "created_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "references": [
+        6
+      ],
+      "type": "index",
+      "data": {
+        "on": 6,
+        "name": "idx_medicines_name",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "name_norm",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "references": [
+        8
+      ],
+      "type": "index",
+      "data": {
+        "on": 8,
+        "name": "idx_medicine_doses_start",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "start_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "references": [
+        8
+      ],
+      "type": "index",
+      "data": {
+        "on": 8,
+        "name": "idx_medicine_doses_created",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "created_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "references": [
+        11
+      ],
+      "type": "index",
+      "data": {
+        "on": 11,
+        "name": "idx_food_entries_start",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "start_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "references": [
+        11
+      ],
+      "type": "index",
+      "data": {
+        "on": 11,
+        "name": "idx_food_entries_end",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "end_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "references": [
+        11
+      ],
+      "type": "index",
+      "data": {
+        "on": 11,
+        "name": "idx_food_entries_created",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "created_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "references": [
+        12
+      ],
+      "type": "index",
+      "data": {
+        "on": 12,
+        "name": "idx_activities_start",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "start_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "references": [
+        12
+      ],
+      "type": "index",
+      "data": {
+        "on": 12,
+        "name": "idx_activities_end",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "end_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "references": [
+        12
+      ],
+      "type": "index",
+      "data": {
+        "on": 12,
+        "name": "idx_activities_created",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "created_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "references": [
+        4
+      ],
+      "type": "index",
+      "data": {
+        "on": 4,
+        "name": "idx_symptoms_start",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "start_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "references": [
+        4
+      ],
+      "type": "index",
+      "data": {
+        "on": 4,
+        "name": "idx_symptoms_end",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "end_sort_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "references": [
+        4
+      ],
+      "type": "index",
+      "data": {
+        "on": 4,
+        "name": "idx_symptoms_created",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "profile_id",
+            "order_by": null
+          },
+          {
+            "column": "deleted_utc_ms",
+            "order_by": null
+          },
+          {
+            "column": "created_utc_ms",
+            "order_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "references": [
+        15
+      ],
+      "type": "index",
+      "data": {
+        "on": 15,
+        "name": "idx_attachments_owner",
+        "sql": null,
+        "unique": false,
+        "columns": [
+          {
+            "column": "owner_type",
+            "order_by": null
+          },
+          {
+            "column": "owner_id",
+            "order_by": null
+          }
+        ]
+      }
+    }
+  ],
+  "fixed_sql": [
+    {
+      "name": "profiles",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"profiles\" (\"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, \"deleted_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"name\" TEXT NOT NULL, \"name_norm\" TEXT NOT NULL, \"date_of_birth\" TEXT NULL, \"doctor_notes\" TEXT NULL, PRIMARY KEY (\"id\"));"
+        }
+      ]
+    },
+    {
+      "name": "labels",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"labels\" (\"id\" TEXT NOT NULL, \"label_type\" TEXT NOT NULL, \"value\" TEXT NOT NULL, \"value_norm\" TEXT NOT NULL, \"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, PRIMARY KEY (\"id\"), UNIQUE (\"label_type\", \"value_norm\"), CHECK (label_type IN ('hospital', 'doctor', 'medicine_name', 'activity', 'symptom_section')));"
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"settings\" (\"key\" TEXT NOT NULL, \"value\" TEXT NOT NULL, PRIMARY KEY (\"key\"));"
+        }
+      ]
+    },
+    {
+      "name": "doctor_visits",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"doctor_visits\" (\"start_kind\" TEXT NULL, \"start_local_date\" TEXT NULL, \"start_minute\" INTEGER NULL, \"start_bucket\" TEXT NULL, \"start_tz_id\" TEXT NULL, \"start_utc_offset_min\" INTEGER NULL, \"start_sort_utc_ms\" INTEGER NULL, \"end_kind\" TEXT NULL, \"end_local_date\" TEXT NULL, \"end_minute\" INTEGER NULL, \"end_bucket\" TEXT NULL, \"end_tz_id\" TEXT NULL, \"end_utc_offset_min\" INTEGER NULL, \"end_sort_utc_ms\" INTEGER NULL, \"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, \"deleted_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"profile_id\" TEXT NOT NULL REFERENCES profiles (id) ON DELETE CASCADE, \"reason_type\" TEXT NULL, \"reason_text\" TEXT NULL, \"hospital_name\" TEXT NULL, \"hospital_norm\" TEXT NULL, \"doctor_name\" TEXT NULL, \"doctor_norm\" TEXT NULL, \"notes\" TEXT NULL, PRIMARY KEY (\"id\"), CHECK (reason_type IS NULL OR reason_type IN ('general_checkup', 'symptoms', 'other')), CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL)))), CHECK ((end_kind IS NULL AND end_local_date IS NULL AND end_minute IS NULL AND end_bucket IS NULL AND end_tz_id IS NULL AND end_utc_offset_min IS NULL AND end_sort_utc_ms IS NULL) OR (end_kind IN ('approx', 'bucket', 'live', 'date_only') AND end_local_date IS NOT NULL AND end_tz_id IS NOT NULL AND end_utc_offset_min IS NOT NULL AND ((end_kind IN ('approx', 'live')) = (end_minute IS NOT NULL)) AND ((end_kind = 'bucket') = (end_bucket IS NOT NULL)) AND (end_minute IS NULL OR end_minute BETWEEN 0 AND 1439) AND (end_bucket IS NULL OR end_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((end_kind = 'date_only') = (end_sort_utc_ms IS NULL)))));"
+        }
+      ]
+    },
+    {
+      "name": "symptoms",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"symptoms\" (\"start_kind\" TEXT NULL, \"start_local_date\" TEXT NULL, \"start_minute\" INTEGER NULL, \"start_bucket\" TEXT NULL, \"start_tz_id\" TEXT NULL, \"start_utc_offset_min\" INTEGER NULL, \"start_sort_utc_ms\" INTEGER NULL, \"end_kind\" TEXT NULL, \"end_local_date\" TEXT NULL, \"end_minute\" INTEGER NULL, \"end_bucket\" TEXT NULL, \"end_tz_id\" TEXT NULL, \"end_utc_offset_min\" INTEGER NULL, \"end_sort_utc_ms\" INTEGER NULL, \"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, \"deleted_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"profile_id\" TEXT NOT NULL REFERENCES profiles (id) ON DELETE CASCADE, \"description\" TEXT NULL, \"body_area\" TEXT NULL, \"severity\" INTEGER NULL, \"is_ongoing\" INTEGER NOT NULL DEFAULT 0 CHECK (\"is_ongoing\" IN (0, 1)), \"notes\" TEXT NULL, PRIMARY KEY (\"id\"), CHECK (severity IS NULL OR severity BETWEEN 1 AND 10), CHECK (is_ongoing = 0 OR end_kind IS NULL), CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL)))), CHECK ((end_kind IS NULL AND end_local_date IS NULL AND end_minute IS NULL AND end_bucket IS NULL AND end_tz_id IS NULL AND end_utc_offset_min IS NULL AND end_sort_utc_ms IS NULL) OR (end_kind IN ('approx', 'bucket', 'live', 'date_only') AND end_local_date IS NOT NULL AND end_tz_id IS NOT NULL AND end_utc_offset_min IS NOT NULL AND ((end_kind IN ('approx', 'live')) = (end_minute IS NOT NULL)) AND ((end_kind = 'bucket') = (end_bucket IS NOT NULL)) AND (end_minute IS NULL OR end_minute BETWEEN 0 AND 1439) AND (end_bucket IS NULL OR end_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((end_kind = 'date_only') = (end_sort_utc_ms IS NULL)))));"
+        }
+      ]
+    },
+    {
+      "name": "doctor_visit_symptoms",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"doctor_visit_symptoms\" (\"visit_id\" TEXT NOT NULL REFERENCES doctor_visits (id) ON DELETE CASCADE, \"symptom_id\" TEXT NOT NULL REFERENCES symptoms (id) ON DELETE CASCADE, PRIMARY KEY (\"visit_id\", \"symptom_id\"));"
+        }
+      ]
+    },
+    {
+      "name": "medicines",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"medicines\" (\"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, \"deleted_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"profile_id\" TEXT NOT NULL REFERENCES profiles (id) ON DELETE CASCADE, \"name\" TEXT NULL, \"name_norm\" TEXT NULL, \"strength\" TEXT NULL, \"form\" TEXT NULL, \"dose_amount\" TEXT NULL, \"is_prescribed\" INTEGER NULL CHECK (\"is_prescribed\" IN (0, 1)), \"prescribed_visit_id\" TEXT NULL REFERENCES doctor_visits (id) ON DELETE SET NULL, \"course_start_date\" TEXT NULL, \"course_end_date\" TEXT NULL, \"status\" TEXT NOT NULL DEFAULT 'active', \"notes\" TEXT NULL, PRIMARY KEY (\"id\"), CHECK (form IS NULL OR form IN ('tablet', 'capsule', 'syrup', 'injection', 'drops', 'inhaler', 'cream_ointment', 'powder', 'other')), CHECK (status IN ('active', 'stopped')));"
+        }
+      ]
+    },
+    {
+      "name": "medicine_schedule_times",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"medicine_schedule_times\" (\"id\" TEXT NOT NULL, \"medicine_id\" TEXT NOT NULL REFERENCES medicines (id) ON DELETE CASCADE, \"time_kind\" TEXT NULL, \"minute\" INTEGER NULL, \"bucket\" TEXT NULL, \"food_relation\" TEXT NULL, \"amount_override\" TEXT NULL, \"sort_order\" INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (\"id\"), CHECK (time_kind IS NULL OR time_kind IN ('approx', 'bucket')), CHECK ((time_kind IS 'approx') = (minute IS NOT NULL)), CHECK ((time_kind IS 'bucket') = (bucket IS NOT NULL)), CHECK (minute IS NULL OR minute BETWEEN 0 AND 1439), CHECK (bucket IS NULL OR bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')), CHECK (food_relation IS NULL OR food_relation IN ('before_food', 'after_food', 'empty_stomach', 'no_instruction')));"
+        }
+      ]
+    },
+    {
+      "name": "medicine_doses",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"medicine_doses\" (\"start_kind\" TEXT NULL, \"start_local_date\" TEXT NULL, \"start_minute\" INTEGER NULL, \"start_bucket\" TEXT NULL, \"start_tz_id\" TEXT NULL, \"start_utc_offset_min\" INTEGER NULL, \"start_sort_utc_ms\" INTEGER NULL, \"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, \"deleted_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"profile_id\" TEXT NOT NULL REFERENCES profiles (id) ON DELETE CASCADE, \"is_substitution\" INTEGER NOT NULL DEFAULT 0 CHECK (\"is_substitution\" IN (0, 1)), \"notes\" TEXT NULL, PRIMARY KEY (\"id\"), CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL)))));"
+        }
+      ]
+    },
+    {
+      "name": "medicine_dose_items",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"medicine_dose_items\" (\"id\" TEXT NOT NULL, \"dose_id\" TEXT NOT NULL REFERENCES medicine_doses (id) ON DELETE CASCADE, \"medicine_id\" TEXT NULL REFERENCES medicines (id) ON DELETE SET NULL, \"medicine_name_snapshot\" TEXT NULL, \"amount\" TEXT NULL, \"actual_food_relation\" TEXT NULL, \"is_substitute\" INTEGER NOT NULL DEFAULT 0 CHECK (\"is_substitute\" IN (0, 1)), \"sort_order\" INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (\"id\"), CHECK (actual_food_relation IS NULL OR actual_food_relation IN ('before_food', 'after_food', 'empty_stomach', 'no_instruction')));"
+        }
+      ]
+    },
+    {
+      "name": "medicine_dose_item_replaced",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"medicine_dose_item_replaced\" (\"id\" TEXT NOT NULL, \"item_id\" TEXT NOT NULL REFERENCES medicine_dose_items (id) ON DELETE CASCADE, \"medicine_id\" TEXT NULL REFERENCES medicines (id) ON DELETE SET NULL, \"medicine_name_snapshot\" TEXT NOT NULL, \"sort_order\" INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (\"id\"));"
+        }
+      ]
+    },
+    {
+      "name": "food_entries",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"food_entries\" (\"start_kind\" TEXT NULL, \"start_local_date\" TEXT NULL, \"start_minute\" INTEGER NULL, \"start_bucket\" TEXT NULL, \"start_tz_id\" TEXT NULL, \"start_utc_offset_min\" INTEGER NULL, \"start_sort_utc_ms\" INTEGER NULL, \"end_kind\" TEXT NULL, \"end_local_date\" TEXT NULL, \"end_minute\" INTEGER NULL, \"end_bucket\" TEXT NULL, \"end_tz_id\" TEXT NULL, \"end_utc_offset_min\" INTEGER NULL, \"end_sort_utc_ms\" INTEGER NULL, \"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, \"deleted_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"profile_id\" TEXT NOT NULL REFERENCES profiles (id) ON DELETE CASCADE, \"description\" TEXT NULL, \"category\" TEXT NULL, \"quantity\" TEXT NULL, \"notes\" TEXT NULL, PRIMARY KEY (\"id\"), CHECK (category IS NULL OR category IN ('meal', 'snack', 'drink', 'water')), CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL)))), CHECK ((end_kind IS NULL AND end_local_date IS NULL AND end_minute IS NULL AND end_bucket IS NULL AND end_tz_id IS NULL AND end_utc_offset_min IS NULL AND end_sort_utc_ms IS NULL) OR (end_kind IN ('approx', 'bucket', 'live', 'date_only') AND end_local_date IS NOT NULL AND end_tz_id IS NOT NULL AND end_utc_offset_min IS NOT NULL AND ((end_kind IN ('approx', 'live')) = (end_minute IS NOT NULL)) AND ((end_kind = 'bucket') = (end_bucket IS NOT NULL)) AND (end_minute IS NULL OR end_minute BETWEEN 0 AND 1439) AND (end_bucket IS NULL OR end_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((end_kind = 'date_only') = (end_sort_utc_ms IS NULL)))));"
+        }
+      ]
+    },
+    {
+      "name": "activities",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"activities\" (\"start_kind\" TEXT NULL, \"start_local_date\" TEXT NULL, \"start_minute\" INTEGER NULL, \"start_bucket\" TEXT NULL, \"start_tz_id\" TEXT NULL, \"start_utc_offset_min\" INTEGER NULL, \"start_sort_utc_ms\" INTEGER NULL, \"end_kind\" TEXT NULL, \"end_local_date\" TEXT NULL, \"end_minute\" INTEGER NULL, \"end_bucket\" TEXT NULL, \"end_tz_id\" TEXT NULL, \"end_utc_offset_min\" INTEGER NULL, \"end_sort_utc_ms\" INTEGER NULL, \"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, \"deleted_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"profile_id\" TEXT NOT NULL REFERENCES profiles (id) ON DELETE CASCADE, \"activity_type\" TEXT NULL, \"custom_name\" TEXT NULL, \"custom_name_norm\" TEXT NULL, \"is_ongoing\" INTEGER NOT NULL DEFAULT 0 CHECK (\"is_ongoing\" IN (0, 1)), \"notes\" TEXT NULL, PRIMARY KEY (\"id\"), CHECK (activity_type IS NULL OR activity_type IN ('wake_up', 'sleep', 'walk', 'run', 'exercise', 'yoga', 'sitting', 'bathroom', 'other')), CHECK (is_ongoing = 0 OR end_kind IS NULL), CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL)))), CHECK ((end_kind IS NULL AND end_local_date IS NULL AND end_minute IS NULL AND end_bucket IS NULL AND end_tz_id IS NULL AND end_utc_offset_min IS NULL AND end_sort_utc_ms IS NULL) OR (end_kind IN ('approx', 'bucket', 'live', 'date_only') AND end_local_date IS NOT NULL AND end_tz_id IS NOT NULL AND end_utc_offset_min IS NOT NULL AND ((end_kind IN ('approx', 'live')) = (end_minute IS NOT NULL)) AND ((end_kind = 'bucket') = (end_bucket IS NOT NULL)) AND (end_minute IS NULL OR end_minute BETWEEN 0 AND 1439) AND (end_bucket IS NULL OR end_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((end_kind = 'date_only') = (end_sort_utc_ms IS NULL)))));"
+        }
+      ]
+    },
+    {
+      "name": "symptom_sections",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"symptom_sections\" (\"id\" TEXT NOT NULL, \"symptom_id\" TEXT NOT NULL REFERENCES symptoms (id) ON DELETE CASCADE, \"name\" TEXT NOT NULL, \"sort_order\" INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (\"id\"));"
+        }
+      ]
+    },
+    {
+      "name": "symptom_entries",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"symptom_entries\" (\"start_kind\" TEXT NULL, \"start_local_date\" TEXT NULL, \"start_minute\" INTEGER NULL, \"start_bucket\" TEXT NULL, \"start_tz_id\" TEXT NULL, \"start_utc_offset_min\" INTEGER NULL, \"start_sort_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"symptom_id\" TEXT NOT NULL REFERENCES symptoms (id) ON DELETE CASCADE, \"entry_kind\" TEXT NOT NULL, \"section_id\" TEXT NULL REFERENCES symptom_sections (id) ON DELETE CASCADE, \"description\" TEXT NULL, \"sort_order\" INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (\"id\"), CHECK (entry_kind IN ('remedy', 'relief', 'custom')), CHECK ((entry_kind = 'custom') = (section_id IS NOT NULL)), CHECK ((start_kind IS NULL AND start_local_date IS NULL AND start_minute IS NULL AND start_bucket IS NULL AND start_tz_id IS NULL AND start_utc_offset_min IS NULL AND start_sort_utc_ms IS NULL) OR (start_kind IN ('approx', 'bucket', 'live', 'date_only') AND start_local_date IS NOT NULL AND start_tz_id IS NOT NULL AND start_utc_offset_min IS NOT NULL AND ((start_kind IN ('approx', 'live')) = (start_minute IS NOT NULL)) AND ((start_kind = 'bucket') = (start_bucket IS NOT NULL)) AND (start_minute IS NULL OR start_minute BETWEEN 0 AND 1439) AND (start_bucket IS NULL OR start_bucket IN ('late_night', 'early_morning', 'morning', 'afternoon', 'evening', 'night')) AND ((start_kind = 'date_only') = (start_sort_utc_ms IS NULL)))));"
+        }
+      ]
+    },
+    {
+      "name": "attachments",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"attachments\" (\"id\" TEXT NOT NULL, \"profile_id\" TEXT NOT NULL REFERENCES profiles (id) ON DELETE CASCADE, \"owner_type\" TEXT NOT NULL, \"owner_id\" TEXT NOT NULL, \"label\" TEXT NOT NULL DEFAULT 'other', \"file_name\" TEXT NOT NULL, \"mime_type\" TEXT NOT NULL, \"size_bytes\" INTEGER NOT NULL, \"sha256_hex\" TEXT NOT NULL, \"width_px\" INTEGER NULL, \"height_px\" INTEGER NULL, \"page_count\" INTEGER NULL, \"data_missing\" INTEGER NOT NULL DEFAULT 0 CHECK (\"data_missing\" IN (0, 1)), \"sort_order\" INTEGER NOT NULL DEFAULT 0, \"created_utc_ms\" INTEGER NOT NULL, PRIMARY KEY (\"id\"), CHECK (owner_type IN ('doctor_visit', 'medicine', 'medicine_dose', 'food_entry', 'activity', 'symptom')), CHECK (label IN ('report', 'prescription', 'medicine_strip', 'photo', 'other')), CHECK (mime_type IN ('image/jpeg', 'image/png', 'application/pdf')));"
+        }
+      ]
+    },
+    {
+      "name": "attachment_data",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"attachment_data\" (\"attachment_id\" TEXT NOT NULL REFERENCES attachments (id) ON DELETE CASCADE, \"bytes\" BLOB NOT NULL, PRIMARY KEY (\"attachment_id\"));"
+        }
+      ]
+    },
+    {
+      "name": "attachment_thumbs",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"attachment_thumbs\" (\"attachment_id\" TEXT NOT NULL REFERENCES attachments (id) ON DELETE CASCADE, \"jpeg\" BLOB NOT NULL, PRIMARY KEY (\"attachment_id\"));"
+        }
+      ]
+    },
+    {
+      "name": "reminders",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"reminders\" (\"created_utc_ms\" INTEGER NOT NULL, \"updated_utc_ms\" INTEGER NOT NULL, \"deleted_utc_ms\" INTEGER NULL, \"id\" TEXT NOT NULL, \"profile_id\" TEXT NOT NULL REFERENCES profiles (id) ON DELETE CASCADE, \"reminder_type\" TEXT NOT NULL, \"schedule_time_id\" TEXT NULL REFERENCES medicine_schedule_times (id) ON DELETE CASCADE, \"label\" TEXT NULL, \"minute\" INTEGER NULL, \"window_start_minute\" INTEGER NULL, \"window_end_minute\" INTEGER NULL, \"interval_hours\" INTEGER NULL, \"weekdays_mask\" INTEGER NOT NULL DEFAULT 127, \"enabled\" INTEGER NOT NULL DEFAULT 1 CHECK (\"enabled\" IN (0, 1)), PRIMARY KEY (\"id\"), CHECK (reminder_type IN ('medicine', 'water', 'food', 'sleep', 'exercise')), CHECK (weekdays_mask BETWEEN 0 AND 127));"
+        }
+      ]
+    },
+    {
+      "name": "reminder_notifications",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE TABLE IF NOT EXISTS \"reminder_notifications\" (\"notification_id\" INTEGER NOT NULL, \"reminder_id\" TEXT NOT NULL REFERENCES reminders (id) ON DELETE CASCADE, \"fire_minute\" INTEGER NOT NULL, \"weekday\" INTEGER NULL, PRIMARY KEY (\"notification_id\"), CHECK (notification_id BETWEEN 1 AND 2147483647));"
+        }
+      ]
+    },
+    {
+      "name": "idx_doctor_visits_start",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_doctor_visits_start ON doctor_visits (profile_id, deleted_utc_ms, start_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_doctor_visits_end",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_doctor_visits_end ON doctor_visits (profile_id, deleted_utc_ms, end_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_doctor_visits_created",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_doctor_visits_created ON doctor_visits (profile_id, deleted_utc_ms, created_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_medicines_name",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_medicines_name ON medicines (profile_id, name_norm)"
+        }
+      ]
+    },
+    {
+      "name": "idx_medicine_doses_start",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_medicine_doses_start ON medicine_doses (profile_id, deleted_utc_ms, start_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_medicine_doses_created",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_medicine_doses_created ON medicine_doses (profile_id, deleted_utc_ms, created_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_food_entries_start",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_food_entries_start ON food_entries (profile_id, deleted_utc_ms, start_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_food_entries_end",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_food_entries_end ON food_entries (profile_id, deleted_utc_ms, end_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_food_entries_created",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_food_entries_created ON food_entries (profile_id, deleted_utc_ms, created_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_activities_start",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_activities_start ON activities (profile_id, deleted_utc_ms, start_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_activities_end",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_activities_end ON activities (profile_id, deleted_utc_ms, end_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_activities_created",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_activities_created ON activities (profile_id, deleted_utc_ms, created_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_symptoms_start",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_symptoms_start ON symptoms (profile_id, deleted_utc_ms, start_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_symptoms_end",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_symptoms_end ON symptoms (profile_id, deleted_utc_ms, end_sort_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_symptoms_created",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_symptoms_created ON symptoms (profile_id, deleted_utc_ms, created_utc_ms)"
+        }
+      ]
+    },
+    {
+      "name": "idx_attachments_owner",
+      "sql": [
+        {
+          "dialect": "sqlite",
+          "sql": "CREATE INDEX idx_attachments_owner ON attachments (owner_type, owner_id)"
+        }
+      ]
+    }
+  ]
+}

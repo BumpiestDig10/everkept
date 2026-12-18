@@ -1,0 +1,27 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+  errors:
+    # DEP-01: any use of a deprecated member fails the analysis.
+    deprecated_member_use: error
+    deprecated_member_use_from_same_package: error
+    # C-03: these rules are errors.
+    prefer_const_constructors: error
+    prefer_final_locals: error
+    avoid_print: error
+    always_declare_return_types: error
+    unawaited_futures: error
+    use_build_context_synchronously: error
+
+linter:
+  rules:
+    - prefer_const_constructors
+    - prefer_final_locals
+    - avoid_print
+    - always_declare_return_types
+    - unawaited_futures
+    - use_build_context_synchronously

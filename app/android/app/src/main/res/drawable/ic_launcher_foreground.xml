@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Everkept icon, foreground (owner Q-104, P10-T4b item 6): drawn on a 108x108 viewport. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- All shapes lie inside the central circle of radius 33 around (54, 54). -->
+    <path
+        android:pathData="M40,32 L40,76"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34.5,38 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0 Z" />
+    <path
+        android:fillColor="#5DCAA5"
+        android:pathData="M32.5,54 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34.5,70 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55.25,34.75 H68.75 A3.25,3.25 0 0 1 68.75,41.25 H55.25 A3.25,3.25 0 0 1 55.25,34.75 Z" />
+    <path
+        android:fillColor="#5DCAA5"
+        android:pathData="M55.25,50.75 H72.75 A3.25,3.25 0 0 1 72.75,57.25 H55.25 A3.25,3.25 0 0 1 55.25,50.75 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55.25,66.75 H63.75 A3.25,3.25 0 0 1 63.75,73.25 H55.25 A3.25,3.25 0 0 1 55.25,66.75 Z" />
+</vector>

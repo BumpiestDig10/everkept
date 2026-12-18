@@ -1,0 +1,9 @@
+# HJ patches to flutter_secure_storage 11.2.0 (owner, Q-28)
+
+Base: flutter_secure_storage 11.2.0 from pub.dev. Do not edit this copy except as `docs/04_ARCHITECTURE.md` §11 says.
+
+**Change 1 of 3: `pubspec.yaml`.** The line `resolution: workspace` is deleted. It is the plugin's own monorepo setting; outside that workspace `flutter pub get` refuses it. Nothing else in that file changed. Reason: the copy lives in this repository (Q-28).
+
+**Change 2 of 3 (patch 1 of 2): "Use PIN" answers exactly once** (`android/src/main/java/com/it_nomads/fluttersecurestorage/FlutterSecureStorage.java`, method `authenticateUser`). Android's `BiometricPrompt` calls only the negative button's listener when that button is tapped, never `onAuthenticationError`; the plugin's listener was empty, so the Dart call never got an answer and the lock screen froze. The listener now answers once with `Biometric authentication error [13]: …` (13 = negative button), which the app sorts as `cancelled`. An `AtomicBoolean` makes sure the success and error callbacks and the listener answer at most once. Reason: Q-28, MT-LOCK-15 "Use PIN" FAIL.
+
+**Change 3 of 3 (patch 2 of 2): `deleteAll` on the biometric store works without the cipher.** `FlutterSecureStorage.java` gets the method `resetWithoutCipher`, and `FlutterSecureStoragePlugin.java` (`MethodRunner.run()`) calls it for `deleteAll` when the store enforces biometrics, before `initialize()` prepares the cipher. It deletes the store's Keystore key, data, wrapped key and algorithm markers, then writes the current markers. Once a biometric Keystore key is permanently invalidated (a fingerprint was added or all were removed), `initialize()` fails for ever with `resetOnError: false`, so `deleteAll()` could never clean it up and fingerprint unlock could never be turned on again. Only the `hj_bio` store enforces biometrics, so `hj_vault` is unchanged. Reason: Q-28.

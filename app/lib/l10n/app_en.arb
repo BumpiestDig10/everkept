@@ -1,0 +1,2258 @@
+{
+  "@@locale": "en",
+  "appTitle": "Everkept",
+  "@appTitle": {
+    "description": "The app name, shown as the title of the app and on the placeholder home screen."
+  },
+  "boot_fatalCipherMissingTitle": "Encryption is unavailable on this build",
+  "@boot_fatalCipherMissingTitle": {
+    "description": "Title of the fatal screen for error E-DB-101: the SQLite build has no encryption, so the app refuses to run."
+  },
+  "bio_promptTitle": "Unlock Everkept",
+  "@bio_promptTitle": {
+    "description": "Title of the system fingerprint prompt."
+  },
+  "bio_promptCancel": "Use PIN",
+  "@bio_promptCancel": {
+    "description": "Cancel button of the system fingerprint prompt."
+  },
+  "pin_hint": "Enter your PIN",
+  "@pin_hint": {
+    "description": "Shown above the PIN pad while no digit has been typed."
+  },
+  "pin_okButton": "OK",
+  "@pin_okButton": {
+    "description": "The confirm key of the PIN pad."
+  },
+  "pin_backspaceTooltip": "Delete last digit",
+  "@pin_backspaceTooltip": {
+    "description": "Tooltip and screen-reader label of the backspace key of the PIN pad."
+  },
+  "pin_digitsEntered": "{count, plural, =0{No digits entered} =1{1 digit entered} other{{count} digits entered}}",
+  "@pin_digitsEntered": {
+    "description": "Screen-reader text for the PIN dots; the PIN itself is never read out.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lock_useFingerprint": "Use fingerprint",
+  "@lock_useFingerprint": {
+    "description": "Button on the lock screen that opens the fingerprint prompt."
+  },
+  "lock_forgotPinLink": "Forgot PIN?",
+  "@lock_forgotPinLink": {
+    "description": "Link on the lock screen to the forgot-PIN screen."
+  },
+  "lock_wrongPin": "Wrong PIN. Failed attempts: {count}",
+  "@lock_wrongPin": {
+    "description": "Shown after a wrong PIN, with the number of wrong tries in a row.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lock_tooManyTries": "Too many tries. Try again in {time}",
+  "@lock_tooManyTries": {
+    "description": "Shown while the wrong-PIN wait is running; time looks like 0:30.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "lock_fingerprintUnavailable": "Fingerprint not available right now",
+  "@lock_fingerprintUnavailable": {
+    "description": "Shown when the fingerprint prompt cannot be used at the moment."
+  },
+  "lock_fingerprintTurnedOff": "Fingerprint unlock was turned off because your phone's fingerprints changed. Use your PIN.",
+  "@lock_fingerprintTurnedOff": {
+    "description": "Shown when the fingerprint key can no longer be used (06 section 2.4)."
+  },
+  "keyUnreadable_title": "Your data can't be unlocked on this phone.",
+  "@keyUnreadable_title": {
+    "description": "Title of the screen for error E-KEY-201 (EC-KEY-01..03)."
+  },
+  "keyUnreadable_body": "The key that protects your data could not be read. This can happen after the phone's security was reset, or when app data was copied from another phone. The data cannot be opened. You can erase everything and start over.",
+  "@keyUnreadable_body": {
+    "description": "Explains the E-KEY-201 screen."
+  },
+  "lockOffer_title": "Turn fingerprint unlock on again?",
+  "@lockOffer_title": {
+    "description": "Title of the dialog offered after a PIN unlock when fingerprint unlock was turned off."
+  },
+  "lockOffer_body": "Fingerprint unlock was turned off because your phone's fingerprints changed. You can turn it on again now.",
+  "@lockOffer_body": {
+    "description": "Body of that dialog."
+  },
+  "error_generic":"Something went wrong. Your data was not changed.",
+  "@error_generic": {
+    "description": "Friendly text for an unexpected error; the error code is shown under it."
+  },
+  "lockSetup_title": "Set up app lock",
+  "@lockSetup_title": {
+    "description": "Title of the PIN setup screen."
+  },
+  "lockSetup_choosePin": "Choose a PIN (4 to 8 digits)",
+  "@lockSetup_choosePin": {
+    "description": "Prompt for the first PIN entry during setup."
+  },
+  "lockSetup_confirmPin": "Enter the PIN again",
+  "@lockSetup_confirmPin": {
+    "description": "Prompt for the second PIN entry."
+  },
+  "lockSetup_mismatch": "PINs don't match",
+  "@lockSetup_mismatch": {
+    "description": "Shown when the two PIN entries differ."
+  },
+  "lockSetup_offerFingerprint": "Use your fingerprint to unlock as well?",
+  "@lockSetup_offerFingerprint": {
+    "description": "Question that offers fingerprint unlock after the PIN is chosen."
+  },
+  "lockSetup_turnOnFingerprint": "Turn on fingerprint",
+  "@lockSetup_turnOnFingerprint": {
+    "description": "Button that turns fingerprint unlock on."
+  },
+  "lockSetup_notNow": "Not now",
+  "@lockSetup_notNow": {
+    "description": "Button that skips the fingerprint offer."
+  },
+  "lockSetup_done": "App lock is on.",
+  "@lockSetup_done": {
+    "description": "Shown when the lock was set up."
+  },
+  "lockSetup_fingerprintNotOn": "Fingerprint unlock wasn't turned on. You can turn it on in Settings.",
+  "@lockSetup_fingerprintNotOn": {
+    "description": "Shown when the lock is on but the fingerprint step was cancelled or failed."
+  },
+  "lockSetup_fingerprintUnsupported": "Fingerprint unlock isn't available on this phone. Use your PIN.",
+  "@lockSetup_fingerprintUnsupported": {
+    "description": "Shown when the phone's Keystore refuses the fingerprint key (D-43)."
+  },
+  "lockSetup_doneButton": "Done",
+  "@lockSetup_doneButton": {
+    "description": "Closes a finished lock flow."
+  },
+  "lockChange_title": "Change PIN",
+  "@lockChange_title": {
+    "description": "Title of the change-PIN screen."
+  },
+  "lockChange_enterCurrent": "Enter your current PIN",
+  "@lockChange_enterCurrent": {
+    "description": "Shown on top of the PIN pad when the current PIN is needed."
+  },
+  "lockChange_newPin": "Enter your new PIN (4 to 8 digits)",
+  "@lockChange_newPin": {
+    "description": "Prompt for the new PIN."
+  },
+  "lockChange_done": "Your PIN was changed.",
+  "@lockChange_done": {
+    "description": "Shown after the PIN was changed."
+  },
+  "lockFresh_title": "Confirm it's you",
+  "@lockFresh_title": {
+    "description": "Title of the screen that asks for the PIN or fingerprint before a lock setting changes."
+  },
+  "lockFresh_explanation": "Enter your PIN or use your fingerprint to continue.",
+  "@lockFresh_explanation": {
+    "description": "Explains why the PIN is asked again."
+  },
+  "error_lockSettingsNotSaved": "Couldn't save the lock settings. Nothing was changed. Please try again.",
+  "@error_lockSettingsNotSaved": {
+    "description": "E-KEY-202: the vault could not be written; the old state is kept."
+  },
+  "common_tryAgain": "Try again",
+  "@common_tryAgain": {
+    "description": "Button that repeats a failed step."
+  },
+  "settings_title": "Settings",
+  "@settings_title": {
+    "description": "Title of the Settings screen and tooltip of the button that opens it."
+  },
+  "settings_appLockSection": "App lock",
+  "@settings_appLockSection": {
+    "description": "Heading of the app lock section in Settings."
+  },
+  "settings_appLockSwitch": "App lock",
+  "@settings_appLockSwitch": {
+    "description": "Switch that turns the PIN lock on or off."
+  },
+  "settings_appLockSubtitle": "Ask for a PIN when the app opens",
+  "@settings_appLockSubtitle": {
+    "description": "Explains the app lock switch."
+  },
+  "settings_changePin": "Change PIN",
+  "@settings_changePin": {
+    "description": "Settings row that opens the change-PIN screen."
+  },
+  "settings_fingerprintSwitch": "Use fingerprint",
+  "@settings_fingerprintSwitch": {
+    "description": "Switch that turns fingerprint unlock on or off."
+  },
+  "settings_screenSection": "Screen",
+  "@settings_screenSection": {
+    "description": "Heading of the screen security section in Settings."
+  },
+  "settings_blockScreenshots": "Block screenshots",
+  "@settings_blockScreenshots": {
+    "description": "Switch for the screenshot and screen recording block (D-12)."
+  },
+  "settings_blockScreenshotsHint": "Blocks screenshots and screen recording, and hides the app in the recent apps list.",
+  "@settings_blockScreenshotsHint": {
+    "description": "Explains the block screenshots switch."
+  },
+  "settings_dataSection": "Your data",
+  "@settings_dataSection": {
+    "description": "Heading of the data section in Settings."
+  },
+  "settings_eraseAll": "Erase all data",
+  "@settings_eraseAll": {
+    "description": "Settings row that opens the erase-all-data screen."
+  },
+  "home_lockNowTooltip": "Lock now",
+  "@home_lockNowTooltip": {
+    "description": "Tooltip of the button that locks the app at once; only shown when the app lock is on."
+  },
+  "wipe_title": "Erase all data",
+  "@wipe_title": {
+    "description": "Title of the erase-all-data screen."
+  },
+  "wipe_explanation": "This erases every profile, record and attachment on this phone, together with your lock settings. It cannot be undone. If you have a backup file, you can restore it afterwards.",
+  "@wipe_explanation": {
+    "description": "Warning on the erase-all-data screen (F-28, D-09)."
+  },
+  "wipe_confirmLabel": "Type ERASE to confirm",
+  "@wipe_confirmLabel": {
+    "description": "Label of the text field that must contain the word ERASE."
+  },
+  "wipe_fallbackText": "Erasing couldn't finish. Clear all app data removes everything this app stores on this phone and closes the app. Open the app again afterwards. Backup files you saved elsewhere are not affected.",
+  "@wipe_fallbackText": {
+    "description": "Shown when a step of the erase failed (for example a lost Keystore key, EC-KEY-01); offers the Android clear-data fallback (Q-24)."
+  },
+  "wipe_clearAllButton": "Clear all app data",
+  "@wipe_clearAllButton": {
+    "description": "Button of the erase fallback that asks Android to clear all data of this app."
+  },
+  "wipe_lastResort": "Open Android Settings → Apps → Everkept → Storage and choose Clear storage (or Clear data).",
+  "@wipe_lastResort": {
+    "description": "Last resort when even the Android clear-data call did not work."
+  },
+  "wipe_eraseButton":"Erase everything",
+  "@wipe_eraseButton": {
+    "description": "Destructive button that erases all data."
+  },
+  "wipe_erasing": "Erasing your data…",
+  "@wipe_erasing": {
+    "description": "Full-screen text while all data is being erased."
+  },
+  "lockForgot_title": "Forgot PIN?",
+  "@lockForgot_title": {
+    "description": "Title of the forgot-PIN screen."
+  },
+  "lockForgot_explanation": "You can set a new PIN with your fingerprint. If that is not possible, the only way back in is to erase all data and start over. Erased data cannot be recovered.",
+  "@lockForgot_explanation": {
+    "description": "Explains the options on the forgot-PIN screen (D-09)."
+  },
+  "lockForgot_resetWithFingerprint": "Reset PIN with fingerprint",
+  "@lockForgot_resetWithFingerprint": {
+    "description": "Button on the forgot-PIN screen; only shown when fingerprint unlock is on."
+  },
+  "lockForgot_eraseButton": "Erase all data and start over",
+  "@lockForgot_eraseButton": {
+    "description": "Button on the forgot-PIN screen that leads to the erase flow."
+  },
+  "confirmDelete_message": "Move to Recently deleted? You can restore it for 7 days.",
+  "@confirmDelete_message": {
+    "description": "Default text of the delete confirmation dialog (D-28)."
+  },
+  "confirmDelete_cancel": "Cancel",
+  "@confirmDelete_cancel": {
+    "description": "Cancel button of the delete confirmation dialog."
+  },
+  "confirmDelete_delete": "Delete",
+  "@confirmDelete_delete": {
+    "description": "Confirm button of the delete confirmation dialog; shown in the error colour."
+  },
+  "unsaved_title": "Discard changes?",
+  "@unsaved_title": {
+    "description": "Title of the dialog shown when a form with unsaved changes is left."
+  },
+  "unsaved_discard": "Discard",
+  "@unsaved_discard": {
+    "description": "Button that leaves the form and drops the changes."
+  },
+  "unsaved_keepEditing": "Keep editing",
+  "@unsaved_keepEditing": {
+    "description": "Button that stays in the form."
+  },
+  "profiles_title": "Profiles",
+  "@profiles_title": {
+    "description": "Title of the profiles list screen."
+  },
+  "profiles_addButton": "Add profile",
+  "@profiles_addButton": {
+    "description": "Button on the profiles list that opens the new-profile form."
+  },
+  "profiles_activeLabel": "Active",
+  "@profiles_activeLabel": {
+    "description": "Marks the active profile in the profiles list."
+  },
+  "profiles_empty": "No profiles yet.",
+  "@profiles_empty": {
+    "description": "Shown on the profiles list when there is no profile."
+  },
+  "profiles_notFound": "This profile no longer exists.",
+  "@profiles_notFound": {
+    "description": "Shown on the edit screen when the profile was removed."
+  },
+  "profiles_noneChip": "No profile",
+  "@profiles_noneChip": {
+    "description": "Text of the profile switcher chip when there is no active profile."
+  },
+  "profiles_switchTooltip": "Switch profile",
+  "@profiles_switchTooltip": {
+    "description": "Tooltip and screen-reader label of the profile switcher chip."
+  },
+  "profiles_manage": "Manage profiles",
+  "@profiles_manage": {
+    "description": "Entry at the end of the profile switcher sheet that opens the profiles list."
+  },
+  "profileForm_createTitle": "New profile",
+  "@profileForm_createTitle": {
+    "description": "App bar title of the form that creates a profile."
+  },
+  "profileForm_editTitle": "Edit profile",
+  "@profileForm_editTitle": {
+    "description": "App bar title of the form that edits a profile."
+  },
+  "profileForm_nameLabel": "Name",
+  "@profileForm_nameLabel": {
+    "description": "Label of the profile name field, the only required field in the app."
+  },
+  "profileForm_nameRequired": "Enter a name.",
+  "@profileForm_nameRequired": {
+    "description": "Error when the profile name is empty."
+  },
+  "profileForm_nameTooLong": "The name can have at most 40 characters.",
+  "@profileForm_nameTooLong": {
+    "description": "Error when the profile name is longer than 40 characters."
+  },
+  "profileForm_nameInvalid": "Use letters only, with one space between words.",
+  "@profileForm_nameInvalid": {
+    "description": "Error when the profile name has digits, punctuation, symbols, emoji or two spaces in a row."
+  },
+  "profileForm_nameTaken": "A profile with this name already exists.",
+  "@profileForm_nameTaken": {
+    "description": "Error when another profile already uses the name."
+  },
+  "profileForm_dobLabel": "Date of birth (optional)",
+  "@profileForm_dobLabel": {
+    "description": "Label of the date of birth row."
+  },
+  "profileForm_dobClearTooltip": "Clear date of birth",
+  "@profileForm_dobClearTooltip": {
+    "description": "Tooltip and screen-reader label of the button that clears the date of birth."
+  },
+  "profileForm_notesLabel": "Notes for doctor (optional)",
+  "@profileForm_notesLabel": {
+    "description": "Label of the notes field of the profile form."
+  },
+  "profileForm_notesHint": "For example allergies",
+  "@profileForm_notesHint": {
+    "description": "Hint inside the notes field of the profile form."
+  },
+  "profileForm_save": "Save",
+  "@profileForm_save": {
+    "description": "Save button of the profile form."
+  },
+  "profileForm_deleteButton": "Delete profile",
+  "@profileForm_deleteButton": {
+    "description": "Button on the edit screen that moves the profile to the bin."
+  },
+  "onboarding_disclaimerTitle": "Welcome to Everkept",
+  "@onboarding_disclaimerTitle": {
+    "description": "Title of the first-launch disclaimer screen."
+  },
+  "onboarding_disclaimerText": "Everkept is a personal diary. It does not give medical advice. Everything you enter stays on this phone.",
+  "@onboarding_disclaimerText": {
+    "description": "The disclaimer of PD-27, shown at first launch and again in Settings → About."
+  },
+  "onboarding_disclaimerButton": "I understand",
+  "@onboarding_disclaimerButton": {
+    "description": "The only button of the disclaimer screen; it accepts the disclaimer."
+  },
+  "onboarding_profileTitle": "Your profile",
+  "@onboarding_profileTitle": {
+    "description": "App bar title of the first-profile screen."
+  },
+  "onboarding_profileIntro": "Who is this journal for? You can add more profiles later.",
+  "@onboarding_profileIntro": {
+    "description": "Text above the first-profile form."
+  },
+  "onboarding_createProfileText": "Create a profile to continue.",
+  "@onboarding_createProfileText": {
+    "description": "Text above the profile form when no profile is left (Q-29)."
+  },
+  "onboarding_profileContinue": "Continue",
+  "@onboarding_profileContinue": {
+    "description": "Button that saves the first profile."
+  },
+  "onboarding_lockTitle": "Protect your journal",
+  "@onboarding_lockTitle": {
+    "description": "Title of the lock offer at the end of onboarding."
+  },
+  "onboarding_lockExplanation": "You can lock Everkept with a PIN, and with your fingerprint if your phone supports it. The lock is optional, and you can turn it on or off later in Settings.",
+  "@onboarding_lockExplanation": {
+    "description": "Explains the optional app lock on the lock offer screen."
+  },
+  "onboarding_lockSetUp": "Set up PIN",
+  "@onboarding_lockSetUp": {
+    "description": "Button on the lock offer that opens the PIN setup."
+  },
+  "onboarding_lockSkip": "Skip for now",
+  "@onboarding_lockSkip": {
+    "description": "Button on the lock offer that finishes onboarding without a lock."
+  },
+  "nav_today": "Today",
+  "@nav_today": {
+    "description": "Label of the Today tab."
+  },
+  "nav_records": "Records",
+  "@nav_records": {
+    "description": "Label of the Records tab."
+  },
+  "nav_timeline": "Timeline",
+  "@nav_timeline": {
+    "description": "Label of the Timeline tab."
+  },
+  "nav_more": "More",
+  "@nav_more": {
+    "description": "Label of the More tab."
+  },
+  "comingSoon_text": "This part is coming soon.",
+  "@comingSoon_text": {
+    "description": "Shown on screens that a later version builds."
+  },
+  "today_quickAddHeading": "Quick add",
+  "@today_quickAddHeading": {
+    "description": "Heading above the quick-add buttons on the Today tab."
+  },
+  "today_visit": "Visit",
+  "@today_visit": {
+    "description": "Quick-add button: doctor visit."
+  },
+  "today_dose": "Medicine dose",
+  "@today_dose": {
+    "description": "Quick-add button: medicine dose."
+  },
+  "today_food": "Food",
+  "@today_food": {
+    "description": "Quick-add button: food and drink."
+  },
+  "today_water": "Water",
+  "@today_water": {
+    "description": "Quick-add button: water."
+  },
+  "today_waterLogged": "Water logged",
+  "@today_waterLogged": {
+    "description": "Snackbar after the + Water quick action."
+  },
+  "today_waterEdit": "Edit",
+  "@today_waterEdit": {
+    "description": "Snackbar action that opens the logged water entry for editing."
+  },
+  "today_activity": "Activity",
+  "@today_activity": {
+    "description": "Quick-add button: activity."
+  },
+  "today_symptom": "Symptom",
+  "@today_symptom": {
+    "description": "Quick-add button: symptom."
+  },
+  "today_startActivity": "Start activity now",
+  "today_startActivityTitle": "Start which activity?",
+  "@today_startActivityTitle": {"description": "Title of the sheet that asks which activity to start now."},
+  "@today_startActivity": {
+    "description": "Quick-add button that starts an activity timer."
+  },
+  "today_startSymptom": "Symptom started now",
+  "@today_startSymptom": {
+    "description": "Quick-add button that records a symptom starting now."
+  },
+  "records_visits": "Doctor visits",
+  "@records_visits": {
+    "description": "Records tile."
+  },
+  "records_medicines": "Medicines",
+  "@records_medicines": {
+    "description": "Records tile."
+  },
+  "records_food": "Food & drink",
+  "@records_food": {
+    "description": "Records tile."
+  },
+  "records_activities": "Activities",
+  "@records_activities": {
+    "description": "Records tile."
+  },
+  "records_symptoms": "Symptoms",
+  "@records_symptoms": {
+    "description": "Records tile."
+  },
+  "more_export": "Export PDF",
+  "@more_export": {
+    "description": "More tab entry."
+  },
+  "more_backup": "Backup",
+  "@more_backup": {
+    "description": "More tab entry."
+  },
+  "more_reminders": "Reminders",
+  "@more_reminders": {
+    "description": "More tab entry."
+  },
+  "more_profiles": "Profiles",
+  "@more_profiles": {
+    "description": "More tab entry."
+  },
+  "more_bin": "Recently deleted",
+  "@more_bin": {
+    "description": "More tab entry."
+  },
+  "more_settings": "Settings",
+  "@more_settings": {
+    "description": "More tab entry."
+  },
+  "more_about": "About",
+  "@more_about": {
+    "description": "More tab entry."
+  },
+  "time_bucketLateNight": "late night",
+  "@time_bucketLateNight": {
+    "description": "Name of the 00:00-03:59 time-of-day bucket, used inside sentences."
+  },
+  "time_bucketEarlyMorning": "early morning",
+  "@time_bucketEarlyMorning": {
+    "description": "Name of the 04:00-07:59 bucket."
+  },
+  "time_bucketMorning": "morning",
+  "@time_bucketMorning": {
+    "description": "Name of the 08:00-11:59 bucket."
+  },
+  "time_bucketAfternoon": "afternoon",
+  "@time_bucketAfternoon": {
+    "description": "Name of the 12:00-15:59 bucket."
+  },
+  "time_bucketEvening": "evening",
+  "@time_bucketEvening": {
+    "description": "Name of the 16:00-19:59 bucket."
+  },
+  "time_bucketNight": "night",
+  "@time_bucketNight": {
+    "description": "Name of the 20:00-23:59 bucket."
+  },
+  "time_notKnown": "time not known",
+  "@time_notKnown": {
+    "description": "Label of a date-only time (D-41)."
+  },
+  "timeField_modeNotSet": "Not set",
+  "@timeField_modeNotSet": {
+    "description": "Time field mode: no time."
+  },
+  "timeField_modeApprox": "Approximate time",
+  "@timeField_modeApprox": {
+    "description": "Time field mode: a clock time to any minute."
+  },
+  "timeField_modeBucket": "Time of day",
+  "@timeField_modeBucket": {
+    "description": "Time field mode: only a time-of-day bucket."
+  },
+  "timeField_modeDateOnly": "Date only",
+  "@timeField_modeDateOnly": {
+    "description": "Time field mode: only a date."
+  },
+  "timeField_modeNow": "Starting now",
+  "@timeField_modeNow": {
+    "description": "Time field mode: the current time (only where allowed)."
+  },
+  "timeField_dateRow": "Date",
+  "@timeField_dateRow": {
+    "description": "Label of the date row of a time field."
+  },
+  "timeField_timeRow": "Time",
+  "@timeField_timeRow": {
+    "description": "Label of the clock time row of a time field."
+  },
+  "timeField_futureDate": "Date can't be in the future.",
+  "@timeField_futureDate": {
+    "description": "Error when an event date is after today."
+  },
+  "timeField_endNotAfter": "The end must be after the start.",
+  "@timeField_endNotAfter": {
+    "description": "Error when the end time is not after the start time."
+  },
+  "time_sometimeIn": "sometime in the {bucket}",
+  "@time_sometimeIn": {
+    "description": "A bucket-only time, e.g. \"sometime in the morning\".",
+    "placeholders": {
+      "bucket": {"type": "String"}
+    }
+  },
+  "time_sometimeBetween": "sometime between {from} and {to}",
+  "@time_sometimeBetween": {
+    "description": "A bucket converted to another zone, e.g. \"sometime between ~9:30 PM and ~1:29 AM EST\".",
+    "placeholders": {
+      "from": {"type": "String"},
+      "to": {"type": "String"}
+    }
+  },
+  "time_entered": "Recorded at {time}",
+  "@time_entered": {
+    "description": "The creation time of a record that has no event time, e.g. \"Recorded at 3:42 PM IST\" (owner, Q-53).",
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "timeField_bucketChip": "{name} ({from}–{to})",
+  "@timeField_bucketChip": {
+    "description": "Chip of a time-of-day bucket with its range, e.g. \"Morning (8:00 AM–11:59 AM)\".",
+    "placeholders": {
+      "name": {"type": "String"},
+      "from": {"type": "String"},
+      "to": {"type": "String"}
+    }
+  },
+  "timeField_zoneHint": "Recorded in {zone} ({id}). Shown here as {time}.",
+  "@timeField_zoneHint": {
+    "description": "Hint under a time recorded in another zone than the phone is in now.",
+    "placeholders": {
+      "zone": {"type": "String"},
+      "id": {"type": "String"},
+      "time": {"type": "String"}
+    }
+  },
+  "settings_timeSection": "Time",
+  "@settings_timeSection": {
+    "description": "Heading of the time settings section."
+  },
+  "settings_timeFormat": "Time format",
+  "@settings_timeFormat": {
+    "description": "Label of the 12/24 hour setting (D-21)."
+  },
+  "settings_timeFormat12": "12-hour",
+  "@settings_timeFormat12": {
+    "description": "Segment: 12-hour clock, e.g. 8:10 AM."
+  },
+  "settings_timeFormat24": "24-hour",
+  "@settings_timeFormat24": {
+    "description": "Segment: 24-hour clock, e.g. 08:10."
+  },
+  "bin_title": "Recently deleted",
+  "@bin_title": {
+    "description": "Title of the Recently deleted screen."
+  },
+  "bin_emptyButton": "Empty bin",
+  "@bin_emptyButton": {
+    "description": "App bar button that erases everything in the bin."
+  },
+  "bin_empty": "Nothing here. Deleted items stay here for 7 days.",
+  "@bin_empty": {
+    "description": "Shown when the bin is empty."
+  },
+  "bin_restore": "Restore",
+  "@bin_restore": {
+    "description": "Button that takes an item out of the bin."
+  },
+  "bin_eraseNow": "Erase now",
+  "@bin_eraseNow": {
+    "description": "Button that erases one item for good."
+  },
+  "bin_restoreProfileFirst": "Restore the profile first.",
+  "@bin_restoreProfileFirst": {
+    "description": "Shown instead of Restore for a record whose profile is also in the bin."
+  },
+  "bin_typeProfile": "Profile",
+  "@bin_typeProfile": {
+    "description": "Type of a bin item."
+  },
+  "bin_typeDoctorVisit": "Doctor visit",
+  "@bin_typeDoctorVisit": {
+    "description": "Type of a bin item."
+  },
+  "bin_typeMedicine": "Medicine",
+  "@bin_typeMedicine": {
+    "description": "Type of a bin item."
+  },
+  "bin_typeMedicineDose": "Medicine dose",
+  "@bin_typeMedicineDose": {
+    "description": "Type of a bin item."
+  },
+  "bin_typeFoodEntry": "Food & drink",
+  "@bin_typeFoodEntry": {
+    "description": "Type of a bin item."
+  },
+  "bin_typeActivity": "Activity",
+  "@bin_typeActivity": {
+    "description": "Type of a bin item."
+  },
+  "bin_typeSymptom": "Symptom",
+  "@bin_typeSymptom": {
+    "description": "Type of a bin item."
+  },
+  "bin_eraseConfirm": "Erase this for good? It cannot be restored.",
+  "@bin_eraseConfirm": {
+    "description": "Question before one bin item is erased."
+  },
+  "bin_eraseConfirmButton": "Erase",
+  "@bin_eraseConfirmButton": {
+    "description": "Confirm button of the erase question."
+  },
+  "bin_emptyConfirm": "Erase everything in Recently deleted for good? This cannot be undone.",
+  "@bin_emptyConfirm": {
+    "description": "Question before the whole bin is emptied."
+  },
+  "bin_restored": "Restored.",
+  "@bin_restored": {
+    "description": "Shown after an item was taken out of the bin."
+  },
+  "bin_gone": "This item is no longer in the bin.",
+  "@bin_gone": {
+    "description": "Shown when an item was erased meanwhile."
+  },
+  "bin_nameClashTitle": "Name already in use",
+  "@bin_nameClashTitle": {
+    "description": "Title of the dialog that asks for a new profile name on restore."
+  },
+  "bin_newNameLabel": "New name",
+  "@bin_newNameLabel": {
+    "description": "Label of the new-name field."
+  },
+  "bin_newNameConfirm": "Restore",
+  "@bin_newNameConfirm": {
+    "description": "Confirm button of the new-name dialog."
+  },
+  "onboarding_restoreProfile": "Restore a deleted profile",
+  "@onboarding_restoreProfile": {
+    "description": "Button on the create-profile screen that opens the bin (Q-29)."
+  },
+  "bin_deletedOn": "Deleted {date}",
+  "@bin_deletedOn": {
+    "description": "When an item was moved to the bin.",
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  "bin_notSpecified": "{type} (not specified)",
+  "@bin_notSpecified": {
+    "description": "Text of a bin item that has no content to show.",
+    "placeholders": {
+      "type": {"type": "String"}
+    }
+  },
+  "bin_nameClashText": "Another profile already uses the name \"{name}\". Enter a new name to restore this profile.",
+  "@bin_nameClashText": {
+    "description": "Text of the new-name dialog.",
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "bin_erasedIn": "Erased in {days, plural, =0{less than a day} =1{1 day} other{{days} days}}",
+  "@bin_erasedIn": {
+    "description": "How long an item stays in the bin.",
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "about_title": "About",
+  "@about_title": {
+    "description": "Title of the About screen."
+  },
+  "about_tagline": "Personal Log",
+  "@about_tagline": {
+    "description": "Shown under the app name on the About screen."
+  },
+  "about_versionUnknown": "Version unknown",
+  "@about_versionUnknown": {
+    "description": "Shown when Flutter does not provide the app version."
+  },
+  "about_disclaimerHeading": "Disclaimer",
+  "@about_disclaimerHeading": {
+    "description": "Heading above the disclaimer on the About screen."
+  },
+  "about_privacyHeading": "Privacy & limitations",
+  "@about_privacyHeading": {
+    "description": "Heading above the list of limitations (06_SECURITY.md section 12)."
+  },
+  "about_limitFingerprint": "Anyone who knows your phone's own screen PIN and can add a fingerprint could possibly open the app with it if key invalidation does not work on that phone.",
+  "@about_limitFingerprint": {
+    "description": "Limitation: fingerprint enrolment (06_SECURITY.md section 12)."
+  },
+  "about_limitLockOff": "With the app lock off, anyone holding the unlocked phone can open the app.",
+  "@about_limitLockOff": {
+    "description": "Limitation: lock off."
+  },
+  "about_limitExports": "Exported PDFs and shared files are outside the app's protection. An app that receives a shared file may keep a copy.",
+  "@about_limitExports": {
+    "description": "Limitation: exports (also EC-EXP-06)."
+  },
+  "about_limitNotifications": "If \"Show details in notifications\" is on, Android stores the notification text without encryption.",
+  "@about_limitNotifications": {
+    "description": "Limitation: notification text."
+  },
+  "about_limitAccessibility": "Screen readers and accessibility services can read the screen even when screenshots are blocked.",
+  "@about_limitAccessibility": {
+    "description": "Limitation: accessibility services."
+  },
+  "about_limitCamera": "Some camera apps keep their own copy of the photos you take.",
+  "@about_limitCamera": {
+    "description": "Limitation: system camera copies (EC-ATT-08)."
+  },
+  "about_limitBinClock": "Items in Recently deleted are erased after 7 days by the phone's clock. If the phone's date is set forward, they are erased early.",
+  "@about_limitBinClock": {
+    "description": "Limitation: bin purge uses the device clock (EC-BIN-03)."
+  },
+  "about_limitUninstall": "If you uninstall the app, Android deletes all its data. Make a backup file first if you want to keep it.",
+  "@about_limitUninstall": {
+    "description": "Limitation: uninstall (EC-DEV-05)."
+  },
+  "about_licences": "Open-source licences",
+  "@about_licences": {
+    "description": "Button that opens the list of open-source licences."
+  },
+  "about_version": "Version {name} (build {number})",
+  "@about_version": {
+    "description": "The app version and build number, e.g. \"Version 1.0.0 (build 1)\".",
+    "placeholders": {
+      "name": {"type": "String"},
+      "number": {"type": "String"}
+    }
+  },
+  "labels_title": "Manage labels",
+  "@labels_title": {
+    "description": "Title of the Manage labels screen and of its Settings entry."
+  },
+  "labels_note": "Changing a label does not change records you already saved.",
+  "@labels_note": {
+    "description": "Note at the top of Manage labels and in the rename dialog (PD-13)."
+  },
+  "labels_tabHospitals": "Hospitals",
+  "@labels_tabHospitals": {
+    "description": "Tab of the Manage labels screen."
+  },
+  "labels_tabDoctors": "Doctors",
+  "@labels_tabDoctors": {
+    "description": "Tab of the Manage labels screen."
+  },
+  "labels_tabMedicines": "Medicines",
+  "@labels_tabMedicines": {
+    "description": "Tab of the Manage labels screen."
+  },
+  "labels_tabActivities": "Activities",
+  "@labels_tabActivities": {
+    "description": "Tab of the Manage labels screen."
+  },
+  "labels_tabSections": "Symptom sections",
+  "@labels_tabSections": {
+    "description": "Tab of the Manage labels screen."
+  },
+  "labels_empty": "No saved labels yet. They are added when you save a record.",
+  "@labels_empty": {
+    "description": "Shown on a Manage labels tab without labels."
+  },
+  "labels_rename": "Rename",
+  "@labels_rename": {
+    "description": "Tooltip of the rename button of a label."
+  },
+  "labels_delete": "Delete",
+  "@labels_delete": {
+    "description": "Tooltip of the delete button of a label."
+  },
+  "labels_renameTitle": "Rename label",
+  "@labels_renameTitle": {
+    "description": "Title of the rename dialog."
+  },
+  "labels_renameField": "Label",
+  "@labels_renameField": {
+    "description": "Label of the text field in the rename dialog."
+  },
+  "labels_exists": "A label with this name already exists.",
+  "@labels_exists": {
+    "description": "Error when the new name is already used by another label of the same kind."
+  },
+  "labels_invalid": "Enter a name of 1 to 120 characters.",
+  "@labels_invalid": {
+    "description": "Error when the new label name is empty or too long."
+  },
+  "labels_deleteConfirm": "Delete this label? Records you already saved are not changed.",
+  "@labels_deleteConfirm": {
+    "description": "Question before a label is deleted."
+  },
+  "settings_journalSection": "Your journal",
+  "@settings_journalSection": {
+    "description": "Heading of the Settings section with the profile, label and bin entries."
+  },
+  "labelField_add": "+ Add '{value}'",
+  "@labelField_add": {
+    "description": "Entry in the label drop-down that adds the typed text as a new label.",
+    "placeholders": {
+      "value": {"type": "String"}
+    }
+  },
+  "home_zoneBanner": "Times are now shown in {zone}",
+  "@home_zoneBanner": {
+    "description": "Banner on Today after the phone time zone changed, e.g. Times are now shown in EST (America/New_York).",
+    "placeholders": {
+      "zone": {"type": "String"}
+    }
+  },
+  "home_zoneBannerOk": "OK",
+  "@home_zoneBannerOk": {
+    "description": "Button that dismisses the time zone banner."
+  },
+  "scan_title": "Scan document",
+  "@scan_title": {
+    "description": "Title of the document scan review screen."
+  },
+  "scan_empty": "No pages yet. Take the first page of your document.",
+  "@scan_empty": {
+    "description": "Shown on the scan review screen before the first photo is taken."
+  },
+  "scan_addPage": "Add page",
+  "@scan_addPage": {
+    "description": "Button that opens the camera for another page."
+  },
+  "scan_save": "Save as PDF",
+  "@scan_save": {
+    "description": "Button that turns the scanned pages into one PDF attachment."
+  },
+  "scan_page": "Page {number}",
+  "@scan_page": {
+    "description": "Title of one page in the scan review list.",
+    "placeholders": {
+      "number": {"type": "int"}
+    }
+  },
+  "scan_rotate": "Turn page {number} clockwise",
+  "@scan_rotate": {
+    "description": "Tooltip of the rotate button of a scanned page.",
+    "placeholders": {
+      "number": {"type": "int"}
+    }
+  },
+  "scan_delete": "Remove page {number}",
+  "@scan_delete": {
+    "description": "Tooltip of the remove button of a scanned page.",
+    "placeholders": {
+      "number": {"type": "int"}
+    }
+  },
+  "scan_move": "Drag to move page {number}",
+  "@scan_move": {
+    "description": "Tooltip of the drag handle of a scanned page.",
+    "placeholders": {
+      "number": {"type": "int"}
+    }
+  },
+  "scan_maxPages": "You can scan up to {count} pages.",
+  "@scan_maxPages": {
+    "description": "Shown when a scan has the most pages allowed.",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "attachError_tooLarge": "This file is larger than 50 MB.",
+  "@attachError_tooLarge": {
+    "description": "E-ATT-401: the file is over the size limit (PD-10)."
+  },
+  "attachError_imageTooLarge": "This image is too large to process.",
+  "@attachError_imageTooLarge": {
+    "description": "EC-ATT-06: the image can't be processed on this phone."
+  },
+  "attachError_unsupported": "This file type isn't supported. Please use JPEG or PNG images, or a PDF.",
+  "@attachError_unsupported": {
+    "description": "E-ATT-402: not a JPEG, PNG, WebP or PDF (PD-10, EC-ATT-04)."
+  },
+  "attachError_readFailed": "Couldn't read the file.",
+  "@attachError_readFailed": {
+    "description": "E-ATT-403: the file could not be read (EC-ATT-02)."
+  },
+  "attachError_noCamera": "No camera app available. You can still choose a photo or a file.",
+  "@attachError_noCamera": {
+    "description": "EC-ATT-01: the camera could not be opened."
+  },
+  "attachStrip_title": "Attachments",
+  "@attachStrip_title": {
+    "description": "Title of the attachments strip on a record form."
+  },
+  "attachStrip_add": "Add",
+  "@attachStrip_add": {
+    "description": "Button that opens the menu of attachment sources."
+  },
+  "attachStrip_takePhoto": "Take photo",
+  "@attachStrip_takePhoto": {
+    "description": "Add menu: open the camera."
+  },
+  "attachStrip_chooseImage": "Choose image",
+  "@attachStrip_chooseImage": {
+    "description": "Add menu: open the photo picker."
+  },
+  "attachStrip_choosePdf": "Choose PDF",
+  "@attachStrip_choosePdf": {
+    "description": "Add menu: open the file picker."
+  },
+  "attachStrip_scanDocument": "Scan document",
+  "@attachStrip_scanDocument": {
+    "description": "Add menu: take several photos and save them as one PDF."
+  },
+  "attachStrip_scanMedicine": "Scan medicine",
+  "@attachStrip_scanMedicine": {
+    "description": "Add menu on medicine forms: photograph a medicine strip (D-22)."
+  },
+  "attachStrip_open": "Open {name}",
+  "@attachStrip_open": {
+    "description": "Screen-reader label of an attachment thumbnail.",
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "attachStrip_remove": "Remove {name}",
+  "@attachStrip_remove": {
+    "description": "Tooltip of the remove button of an attachment thumbnail.",
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "viewer_unavailable": "Preview not available",
+  "@viewer_unavailable": {
+    "description": "Shown instead of a page or image that can't be displayed, for example a password-protected PDF. The file is kept (02 §10)."
+  },
+  "viewer_protectedPdf": "This PDF is password-protected.",
+  "@viewer_protectedPdf": {
+    "description": "Shown in the attachment viewer instead of a page of a password-protected PDF (02 §10, Q-63). A damaged PDF keeps viewer_unavailable."
+  },
+  "viewer_openInOtherApp": "Open in another app",
+  "@viewer_openInOtherApp": {
+    "description": "Button under viewer_protectedPdf: hands the PDF to the phone's own PDF viewer, which asks for the password (Q-63)."
+  },
+  "viewer_noPdfApp": "No app on this phone can open PDFs.",
+  "@viewer_noPdfApp": {
+    "description": "Shown when [Open in another app] finds no app that opens PDFs (Q-63)."
+  },
+  "viewer_notAvailable": "Attachment not available",
+  "@viewer_notAvailable": {
+    "description": "Shown when the file data is missing, for example after a backup without attachments was restored."
+  },
+  "viewer_rename": "Rename",
+  "@viewer_rename": {
+    "description": "Tooltip of the rename button in the attachment viewer."
+  },
+  "viewer_delete": "Delete",
+  "@viewer_delete": {
+    "description": "Tooltip of the delete button in the attachment viewer."
+  },
+  "viewer_deleteMessage": "Delete this attachment for good? It is not moved to Recently deleted.",
+  "@viewer_deleteMessage": {
+    "description": "Question of the delete dialog of the attachment viewer (02 §10)."
+  },
+  "viewer_deleteConfirm": "Delete",
+  "@viewer_deleteConfirm": {
+    "description": "The destructive button of that dialog."
+  },
+  "viewer_renameTitle": "Rename attachment",
+  "@viewer_renameTitle": {
+    "description": "Title of the rename dialog."
+  },
+  "viewer_renameField": "File name",
+  "@viewer_renameField": {
+    "description": "Label of the file name field in the rename dialog."
+  },
+  "viewer_renameSave": "Save",
+  "@viewer_renameSave": {
+    "description": "Confirms the new file name."
+  },
+  "viewer_renameCancel": "Cancel",
+  "@viewer_renameCancel": {
+    "description": "Closes the rename dialog."
+  },
+  "viewer_pageOf": "Page {number} of {total}",
+  "@viewer_pageOf": {
+    "description": "Screen-reader label of one page of a PDF in the viewer.",
+    "placeholders": {
+      "number": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "attachStrip_label": "Label: {label}",
+  "@attachStrip_label": {
+    "description": "Screen-reader label and tooltip of the label button of an attachment; it opens the label menu.",
+    "placeholders": {
+      "label": {"type": "String"}
+    }
+  },
+  "attachStrip_limit":"You can attach up to {count} files to one record.",
+  "@attachStrip_limit": {
+    "description": "Shown when a record has the most attachments allowed (EC-ATT-09).",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "visitForm_hospitalLabel": "Hospital or clinic",
+  "@visitForm_hospitalLabel": {
+    "description": "Label of the hospital field in the doctor visit form (a label drop-down, PD-13)."
+  },
+  "visitForm_doctorLabel": "Doctor",
+  "@visitForm_doctorLabel": {
+    "description": "Label of the doctor field in the doctor visit form (a label drop-down, PD-13)."
+  },
+  "visits_empty": "No doctor visits yet.",
+  "@visits_empty": {"description": "Hint on the empty visit list."},
+  "visits_add": "Add a doctor visit",
+  "@visits_add": {"description": "Primary button on the empty visit list."},
+  "visits_addTooltip": "Add doctor visit",
+  "@visits_addTooltip": {"description": "Tooltip of the + button on the visit list."},
+  "visit_notSpecified": "Doctor visit (not specified)",
+  "@visit_notSpecified": {"description": "Title of a visit with nothing filled in (D-40)."},
+  "visit_reasonGeneral": "General check-up",
+  "@visit_reasonGeneral": {"description": "Visit reason type (PD-05)."},
+  "visit_reasonSymptoms": "Symptoms",
+  "@visit_reasonSymptoms": {"description": "Visit reason type (PD-05)."},
+  "visit_reasonOther": "Other",
+  "@visit_reasonOther": {"description": "Visit reason type (PD-05)."},
+  "visitForm_titleNew": "New doctor visit",
+  "@visitForm_titleNew": {"description": "App bar title of the new visit form."},
+  "visitForm_titleEdit": "Edit doctor visit",
+  "@visitForm_titleEdit": {"description": "App bar title of the edit visit form."},
+  "visitForm_save": "Save",
+  "@visitForm_save": {"description": "Save button of the visit form."},
+  "visitForm_reasonTypeLabel": "Reason for the visit",
+  "@visitForm_reasonTypeLabel": {"description": "Heading of the reason type choice."},
+  "visitForm_reasonTextLabel": "What prompted the visit",
+  "@visitForm_reasonTextLabel": {"description": "Label of the reason description field."},
+  "visitForm_reasonTextHint": "What prompted the visit, in your own words",
+  "@visitForm_reasonTextHint": {"description": "Hint of the reason description field."},
+  "visitForm_startLabel": "Visit start",
+  "@visitForm_startLabel": {"description": "Label of the visit start time field."},
+  "visitForm_endLabel": "Visit end",
+  "@visitForm_endLabel": {"description": "Label of the visit end time field."},
+  "visitForm_notesLabel": "Notes",
+  "@visitForm_notesLabel": {"description": "Label of the notes field."},
+  "visitDetail_title": "Doctor visit",
+  "@visitDetail_title": {"description": "App bar title of the visit detail screen."},
+  "visitDetail_edit": "Edit",
+  "@visitDetail_edit": {"description": "Edit button on the visit detail screen."},
+  "visitDetail_delete": "Delete",
+  "@visitDetail_delete": {"description": "Delete button on the visit detail screen."},
+  "visitDetail_missing": "This item no longer exists.",
+  "@visitDetail_missing": {"description": "Shown when a visit cannot be found."},
+  "visitDetail_deleted": "Moved to Recently deleted.",
+  "@visitDetail_deleted": {"description": "Snackbar after deleting a visit."},
+  "visitDetail_medicines": "Medicines prescribed",
+  "@visitDetail_medicines": {"description": "Heading of the medicines linked to the visit."},
+  "visitDetail_noMedicines": "No medicines linked to this visit.",
+  "@visitDetail_noMedicines": {"description": "Shown when no medicine was prescribed at the visit."},
+  "visitDetail_unnamedMedicine": "Unnamed medicine",
+  "@visitDetail_unnamedMedicine": {"description": "Name of a linked medicine without a name."},
+  "visitDetail_attachments": "Attachments",
+  "@visitDetail_attachments": {"description": "Heading of the visit's attachments."},
+  "recordError_tooLong": "This text is too long.",
+  "@recordError_tooLong": {"description": "Error under a text field that is over its limit."},
+  "recordError_tooMany": "Too many attachments.",
+  "@recordError_tooMany": {"description": "Error when a record has more than 20 attachments."},
+  "recordError_invalid": "This value isn't valid.",
+  "@recordError_invalid": {"description": "Error for a value that is not allowed."},
+  "attachLabel_report": "Report",
+  "@attachLabel_report": {"description": "Attachment label."},
+  "attachLabel_prescription": "Prescription",
+  "@attachLabel_prescription": {"description": "Attachment label."},
+  "attachLabel_medicineStrip": "Medicine strip",
+  "@attachLabel_medicineStrip": {"description": "Attachment label."},
+  "attachLabel_photo": "Photo",
+  "@attachLabel_photo": {"description": "Attachment label."},
+  "attachLabel_other": "Other",
+  "@attachLabel_other": {"description": "Attachment label."},
+  "medicines_tabMedicines": "Medicines",
+  "@medicines_tabMedicines": {"description": "Tab of the medicine list: the courses."},
+  "medicines_tabDoses": "Doses",
+  "@medicines_tabDoses": {"description": "Tab of the medicine list: the dose log."},
+  "medicines_addTooltip": "Add medicine",
+  "@medicines_addTooltip": {"description": "Tooltip of the + button on the Medicines tab."},
+  "medicines_empty": "No medicines yet.",
+  "@medicines_empty": {"description": "Hint of an empty medicine list."},
+  "medicines_add": "Add a medicine",
+  "@medicines_add": {"description": "Button of an empty medicine list."},
+  "medicine_unnamed": "Unnamed medicine",
+  "@medicine_unnamed": {"description": "Title of a medicine without a name (D-40)."},
+  "medicine_statusActive": "Active",
+  "@medicine_statusActive": {"description": "Medicine status."},
+  "medicine_statusStopped": "Stopped",
+  "@medicine_statusStopped": {"description": "Medicine status."},
+  "medicine_formTablet": "Tablet",
+  "@medicine_formTablet": {"description": "Medicine form (PD-06)."},
+  "medicine_formCapsule": "Capsule",
+  "@medicine_formCapsule": {"description": "Medicine form (PD-06)."},
+  "medicine_formSyrup": "Syrup",
+  "@medicine_formSyrup": {"description": "Medicine form (PD-06)."},
+  "medicine_formInjection": "Injection",
+  "@medicine_formInjection": {"description": "Medicine form (PD-06)."},
+  "medicine_formDrops": "Drops",
+  "@medicine_formDrops": {"description": "Medicine form (PD-06)."},
+  "medicine_formInhaler": "Inhaler",
+  "@medicine_formInhaler": {"description": "Medicine form (PD-06)."},
+  "medicine_formCreamOintment": "Cream/Ointment",
+  "@medicine_formCreamOintment": {"description": "Medicine form (PD-06)."},
+  "medicine_formPowder": "Powder",
+  "@medicine_formPowder": {"description": "Medicine form (PD-06)."},
+  "medicine_formOther": "Other",
+  "@medicine_formOther": {"description": "Medicine form (PD-06)."},
+  "medicine_foodBefore": "Before food",
+  "@medicine_foodBefore": {"description": "Food relation (PD-06)."},
+  "medicine_foodAfter": "After food",
+  "@medicine_foodAfter": {"description": "Food relation (PD-06)."},
+  "medicine_foodEmptyStomach": "Empty stomach",
+  "@medicine_foodEmptyStomach": {"description": "Food relation (PD-06)."},
+  "medicine_foodNoInstruction": "No instruction",
+  "@medicine_foodNoInstruction": {"description": "Food relation (PD-06)."},
+  "medicineForm_titleNew": "New medicine",
+  "@medicineForm_titleNew": {"description": "Title of the new-medicine form."},
+  "medicineForm_titleEdit": "Edit medicine",
+  "@medicineForm_titleEdit": {"description": "Title of the edit-medicine form."},
+  "medicineForm_save": "Save",
+  "@medicineForm_save": {"description": "Save button of the medicine form."},
+  "medicineForm_nameLabel": "Medicine name",
+  "@medicineForm_nameLabel": {"description": "Label of the medicine name field."},
+  "medicineForm_nameHint": "As written on the strip",
+  "@medicineForm_nameHint": {"description": "Hint of the medicine name field."},
+  "medicineForm_strengthLabel": "Strength",
+  "@medicineForm_strengthLabel": {"description": "Label of the strength field, e.g. 650 mg."},
+  "medicineForm_formLabel": "Form",
+  "@medicineForm_formLabel": {"description": "Label of the medicine form chips."},
+  "medicineForm_doseAmountLabel": "Amount per dose",
+  "@medicineForm_doseAmountLabel": {"description": "Label of the amount per dose field, e.g. 1 tablet."},
+  "medicineForm_prescribedLabel": "Prescribed by a doctor?",
+  "@medicineForm_prescribedLabel": {"description": "Label of the prescribed choice."},
+  "medicineForm_yes": "Yes",
+  "@medicineForm_yes": {"description": "Choice chip."},
+  "medicineForm_no": "No",
+  "@medicineForm_no": {"description": "Choice chip."},
+  "medicineForm_visitLabel": "Prescribed at visit",
+  "@medicineForm_visitLabel": {"description": "Label of the doctor visit picker."},
+  "medicineForm_visitNone": "Not set",
+  "@medicineForm_visitNone": {"description": "Entry of the visit picker for no visit."},
+  "medicineForm_courseStartLabel": "Course start date",
+  "@medicineForm_courseStartLabel": {"description": "Label of the course start date."},
+  "medicineForm_courseEndLabel": "Course end date",
+  "@medicineForm_courseEndLabel": {"description": "Label of the course end date."},
+  "medicineForm_dateNotSet": "Not set",
+  "@medicineForm_dateNotSet": {"description": "Shown for a course date that is not set."},
+  "medicineForm_clearDate": "Clear date",
+  "@medicineForm_clearDate": {"description": "Tooltip of the button that clears a course date."},
+  "medicineForm_statusLabel": "Status",
+  "@medicineForm_statusLabel": {"description": "Label of the status chips."},
+  "medicineForm_scheduleHeading": "Daily dose times",
+  "@medicineForm_scheduleHeading": {"description": "Heading of the schedule editor."},
+  "medicineForm_scheduleHint": "When the doctor asked you to take it",
+  "@medicineForm_scheduleHint": {"description": "Hint under the schedule heading."},
+  "medicineForm_scheduleAdd": "Add a time",
+  "@medicineForm_scheduleAdd": {"description": "Button that adds a schedule time."},
+  "medicineForm_scheduleRemove": "Remove this time",
+  "@medicineForm_scheduleRemove": {"description": "Tooltip of the button that removes a schedule time."},
+  "medicineForm_scheduleModeClock": "Clock time",
+  "@medicineForm_scheduleModeClock": {"description": "Schedule time mode: a time of the clock."},
+  "medicineForm_scheduleClockRow": "Time",
+  "@medicineForm_scheduleClockRow": {"description": "Label of the clock time of a schedule row."},
+  "medicineForm_scheduleFood": "Food",
+  "@medicineForm_scheduleFood": {"description": "Label of the food relation of a schedule row."},
+  "medicineForm_scheduleAmount": "Amount (optional)",
+  "@medicineForm_scheduleAmount": {"description": "Label of the amount override of a schedule row."},
+  "medicineForm_notesLabel": "Notes",
+  "@medicineForm_notesLabel": {"description": "Label of the notes field."},
+  "medicineError_scheduleTooMany": "Too many dose times. At most 8.",
+  "@medicineError_scheduleTooMany": {"description": "Error when the schedule has more than 8 times."},
+  "medicineError_courseEnd": "The end date can't be before the start date.",
+  "@medicineError_courseEnd": {"description": "Error when the course end is before its start."},
+  "medicineDetail_title": "Medicine",
+  "@medicineDetail_title": {"description": "Title of the medicine detail screen."},
+  "medicineDetail_edit": "Edit",
+  "@medicineDetail_edit": {"description": "Edit button."},
+  "medicineDetail_delete": "Delete",
+  "@medicineDetail_delete": {"description": "Delete button."},
+  "medicineDetail_missing": "This item no longer exists.",
+  "@medicineDetail_missing": {"description": "Shown for a medicine that was erased."},
+  "medicineDetail_deleted": "Moved to Recently deleted.",
+  "@medicineDetail_deleted": {"description": "Snackbar after a medicine was deleted."},
+  "medicineDetail_attachments": "Attachments",
+  "@medicineDetail_attachments": {"description": "Heading of the medicine's attachments."},
+  "medicineDetail_schedule": "Daily dose times",
+  "@medicineDetail_schedule": {"description": "Heading of the schedule on the detail screen."},
+  "medicineDetail_recentDoses": "Recent doses",
+  "@medicineDetail_recentDoses": {"description": "Heading of the doses of this medicine."},
+  "medicineDetail_noDoses": "No doses logged yet.",
+  "@medicineDetail_noDoses": {"description": "Shown when the medicine has no doses."},
+  "medicineDetail_prescribedAt": "Prescribed at",
+  "@medicineDetail_prescribedAt": {"description": "Label of the visit a medicine was prescribed at."},
+  "medicineDetail_period": "Course",
+  "@medicineDetail_period": {"description": "Label of the course dates."},
+  "visitForm_saveAndAddMedicine": "Save and add medicine",
+  "@visitForm_saveAndAddMedicine": {"description": "Button in the Medicines prescribed section of the visit form: saves the visit, then opens the medicine form linked to it (Q-44)."},
+  "visitDetail_addMedicine": "+ Add medicine from this visit",
+  "@visitDetail_addMedicine": {"description": "Button on the visit detail that opens the medicine form with the visit linked (PD-29)."},
+  "link_visitInBin": "A visit in Recently deleted",
+  "@link_visitInBin": {"description": "Shown for a link to a doctor visit that is in Recently deleted (Q-42)."},
+  "visitDetail_inBin": "This record is in Recently deleted.",
+  "@visitDetail_inBin": {"description": "Shown on the detail screen of a visit that is in Recently deleted (Q-42)."},
+  "dose_notSpecified": "Took medicine (not specified)",
+  "@dose_notSpecified": {"description": "Title of a dose with nothing filled in (D-40)."},
+  "dose_medicineNotSpecified": "Medicine not specified",
+  "@dose_medicineNotSpecified": {"description": "A dose item with no medicine picked (EC-MED-10, Q-44); never shown as deleted."},
+  "doses_empty": "No doses logged yet.",
+  "@doses_empty": {"description": "Hint of an empty dose list."},
+  "doses_add": "Log a dose",
+  "@doses_add": {"description": "Button of an empty dose list."},
+  "doses_addTooltip": "Log a dose",
+  "@doses_addTooltip": {"description": "Tooltip of the + button on the Doses tab."},
+  "doseForm_titleNew": "New medicine dose",
+  "@doseForm_titleNew": {"description": "Title of the new-dose form."},
+  "doseForm_titleEdit": "Edit medicine dose",
+  "@doseForm_titleEdit": {"description": "Title of the edit-dose form."},
+  "doseForm_save": "Save",
+  "@doseForm_save": {"description": "Save button of the dose form."},
+  "doseForm_timeLabel": "Time taken",
+  "@doseForm_timeLabel": {"description": "Label of the dose time."},
+  "doseForm_itemsHeading": "Medicines taken",
+  "@doseForm_itemsHeading": {"description": "Heading of the list of medicines in a dose."},
+  "doseForm_itemMedicine": "Medicine",
+  "@doseForm_itemMedicine": {"description": "Label of the medicine picker of a dose item."},
+  "doseForm_itemNone": "Not set",
+  "@doseForm_itemNone": {"description": "Entry of the medicine picker for no medicine."},
+  "doseForm_itemAmount": "Amount taken",
+  "@doseForm_itemAmount": {"description": "Label of the amount of a dose item."},
+  "doseForm_itemFood": "How it was taken",
+  "@doseForm_itemFood": {"description": "Label of the actual food relation of a dose item."},
+  "doseForm_itemSubstitute": "This is a substitute",
+  "@doseForm_itemSubstitute": {"description": "Checkbox: this item was taken instead of a prescribed medicine."},
+  "doseForm_itemRemove": "Remove this medicine",
+  "@doseForm_itemRemove": {"description": "Tooltip of the button that removes a dose item."},
+  "doseForm_addItem": "Add a medicine",
+  "@doseForm_addItem": {"description": "Button that adds a dose item."},
+  "doseForm_newMedicine": "New medicine",
+  "@doseForm_newMedicine": {"description": "Button that opens the quick form for a new medicine."},
+  "doseForm_newMedicineTitle": "New medicine",
+  "@doseForm_newMedicineTitle": {"description": "Title of the quick form for a new medicine."},
+  "doseForm_newMedicineAdd": "Add",
+  "@doseForm_newMedicineAdd": {"description": "Button that saves the quick medicine form."},
+  "doseForm_newMedicineCancel": "Cancel",
+  "@doseForm_newMedicineCancel": {"description": "Button that closes the quick medicine form."},
+  "doseForm_replacedHeading": "Instead of",
+  "@doseForm_replacedHeading": {"description": "Heading of the \"Instead of\" medicines of a substitute item (Q-44)."},
+  "doseForm_notesLabel": "Notes",
+  "@doseForm_notesLabel": {"description": "Label of the notes field."},
+  "doseError_selfReplace": "A medicine can't replace itself.",
+  "@doseError_selfReplace": {"description": "Error when a medicine is both a substitute and replaced (EC-MED-04)."},
+  "doseError_tooManyItems": "Too many medicines. At most 10.",
+  "@doseError_tooManyItems": {"description": "Error when a dose has more than 10 items."},
+  "doseError_tooManyReplaced": "Too many replaced medicines. At most 10.",
+  "@doseError_tooManyReplaced": {"description": "Error when a dose replaces more than 10 medicines."},
+  "doseError_amountTooLong": "An amount is too long.",
+  "@doseError_amountTooLong": {"description": "Error when a dose item's amount is over its limit."},
+  "doseDetail_title": "Medicine dose",
+  "@doseDetail_title": {"description": "Title of the dose detail screen."},
+  "doseDetail_edit": "Edit",
+  "@doseDetail_edit": {"description": "Edit button."},
+  "doseDetail_delete": "Delete",
+  "@doseDetail_delete": {"description": "Delete button."},
+  "doseDetail_missing": "This item no longer exists.",
+  "@doseDetail_missing": {"description": "Shown for a dose that was erased."},
+  "doseDetail_deleted": "Moved to Recently deleted.",
+  "@doseDetail_deleted": {"description": "Snackbar after a dose was deleted."},
+  "doseDetail_inBin": "This record is in Recently deleted.",
+  "@doseDetail_inBin": {"description": "Shown on the detail screen of a dose that is in Recently deleted (Q-42)."},
+  "doseDetail_attachments": "Attachments",
+  "@doseDetail_attachments": {"description": "Heading of the dose's attachments."},
+  "doseDetail_items": "Medicines taken",
+  "@doseDetail_items": {"description": "Heading of the medicines of a dose."},
+  "dose_substituteMark": "substitute",
+  "@dose_substituteMark": {"description": "Mark after a dose item that was taken as a substitute."},
+  "link_medicineInBin": "A medicine in Recently deleted",
+  "@link_medicineInBin": {"description": "Shown for a link to a medicine that is in Recently deleted (Q-42)."},
+  "medicineDetail_logDose": "Log a dose now",
+  "@medicineDetail_logDose": {"description": "Button on the medicine detail that opens a new dose with this medicine and the current time."},
+  "dose_instruction": "{relation} (~{time})",
+  "@dose_instruction": {"description": "A doctor's food instruction with a clock time, e.g. \"after food (~8:00 AM)\".", "placeholders": {"relation": {"type": "String"}, "time": {"type": "String"}}},
+  "dose_instructionBucket": "{relation} ({bucket})",
+  "@dose_instructionBucket": {"description": "A doctor's food instruction with a time of day, e.g. \"before food (night)\".", "placeholders": {"relation": {"type": "String"}, "bucket": {"type": "String"}}},
+  "dose_warning": "⚠ {name}: doctor's instruction: {instructions}",
+  "@dose_warning": {"description": "Non-blocking warning under a dose item (PD-28).", "placeholders": {"name": {"type": "String"}, "instructions": {"type": "String"}}},
+  "dose_insteadOf": "instead of: {names}",
+  "@dose_insteadOf": {"description": "Part of a dose line that lists the replaced medicines (D-23).", "placeholders": {"names": {"type": "String"}}},
+  "dose_deletedName": "{name} (deleted)",
+  "@dose_deletedName": {"description": "Name of a medicine that was erased since the dose was saved (EC-MED-02).", "placeholders": {"name": {"type": "String"}}},
+  "medicineDetail_inBin": "This record is in Recently deleted.",
+  "@medicineDetail_inBin": {"description": "Shown on the detail screen of a medicine that is in Recently deleted (Q-42)."},
+  "dose_inBinName": "{name} (in Recently deleted)",
+  "@dose_inBinName": {"description": "Name of a medicine that is in Recently deleted, on a dose (EC-MED-03).", "placeholders": {"name": {"type": "String"}}},
+  "food_categoryMeal": "Meal",
+  "@food_categoryMeal": {"description": "Food category (PD-07)."},
+  "food_categorySnack": "Snack",
+  "@food_categorySnack": {"description": "Food category (PD-07)."},
+  "food_categoryDrink": "Drink",
+  "@food_categoryDrink": {"description": "Food category (PD-07)."},
+  "food_categoryWater": "Water",
+  "@food_categoryWater": {"description": "Food category (PD-07)."},
+  "food_notSpecified": "Food/drink (not specified)",
+  "@food_notSpecified": {"description": "Title of a food or drink entry with nothing filled in (D-40)."},
+  "food_empty": "No food or drink logged yet.",
+  "@food_empty": {"description": "Hint on the empty food list."},
+  "food_add": "Add food or drink",
+  "@food_add": {"description": "Primary button on the empty food list."},
+  "food_addTooltip": "Add food or drink",
+  "@food_addTooltip": {"description": "Tooltip of the + button on the food list."},
+  "foodForm_titleNew": "New food or drink",
+  "@foodForm_titleNew": {"description": "App bar title of the new food form."},
+  "foodForm_titleEdit": "Edit food or drink",
+  "@foodForm_titleEdit": {"description": "App bar title of the edit food form."},
+  "foodForm_save": "Save",
+  "@foodForm_save": {"description": "Save button of the food form."},
+  "foodForm_categoryLabel": "Category",
+  "@foodForm_categoryLabel": {"description": "Heading of the food category choice."},
+  "foodForm_descriptionLabel": "What",
+  "@foodForm_descriptionLabel": {"description": "Label of the field for what was eaten or drunk."},
+  "foodForm_descriptionHint": "e.g. 2 rotis, dal",
+  "@foodForm_descriptionHint": {"description": "Hint of the food description field."},
+  "foodForm_quantityLabel": "Quantity",
+  "@foodForm_quantityLabel": {"description": "Label of the quantity field."},
+  "foodForm_quantityHint": "e.g. 1 bowl, 250 ml",
+  "@foodForm_quantityHint": {"description": "Hint of the quantity field."},
+  "foodForm_startLabel": "Time",
+  "@foodForm_startLabel": {"description": "Label of the food time field (the start)."},
+  "foodForm_endLabel": "End time",
+  "@foodForm_endLabel": {"description": "Label of the food end time field."},
+  "foodForm_notesLabel": "Notes",
+  "@foodForm_notesLabel": {"description": "Label of the notes field."},
+  "foodDetail_title": "Food & drink",
+  "@foodDetail_title": {"description": "App bar title of the food detail screen."},
+  "foodDetail_edit": "Edit",
+  "@foodDetail_edit": {"description": "Edit button on the food detail screen."},
+  "foodDetail_delete": "Delete",
+  "@foodDetail_delete": {"description": "Delete button on the food detail screen."},
+  "foodDetail_missing": "This item no longer exists.",
+  "@foodDetail_missing": {"description": "Shown when a food entry cannot be found."},
+  "foodDetail_deleted": "Moved to Recently deleted.",
+  "@foodDetail_deleted": {"description": "Snackbar after deleting a food entry."},
+  "foodDetail_attachments": "Attachments",
+  "@foodDetail_attachments": {"description": "Heading of the food entry's attachments."},
+  "foodDetail_inBin": "This record is in Recently deleted.",
+  "@foodDetail_inBin": {"description": "Shown on the detail screen of a food entry that is in Recently deleted (Q-42)."},
+  "activity_typeWakeUp": "Wake up",
+  "@activity_typeWakeUp": {"description": "Activity type (PD-08)."},
+  "activity_typeSleep": "Sleep",
+  "@activity_typeSleep": {"description": "Activity type (PD-08)."},
+  "activity_typeWalk": "Walk",
+  "@activity_typeWalk": {"description": "Activity type (PD-08)."},
+  "activity_typeRun": "Run",
+  "@activity_typeRun": {"description": "Activity type (PD-08)."},
+  "activity_typeExercise": "Exercise",
+  "@activity_typeExercise": {"description": "Activity type (PD-08)."},
+  "activity_typeYoga": "Yoga",
+  "@activity_typeYoga": {"description": "Activity type (PD-08)."},
+  "activity_typeSitting": "Sitting",
+  "@activity_typeSitting": {"description": "Activity type (PD-08)."},
+  "activity_typeBathroom": "Bathroom",
+  "@activity_typeBathroom": {"description": "Activity type (PD-08)."},
+  "activity_typeOther": "Other",
+  "@activity_typeOther": {"description": "Activity type with a custom name (PD-08)."},
+  "activity_notSpecified": "Activity (not specified)",
+  "@activity_notSpecified": {"description": "Title of an activity with nothing filled in (D-40)."},
+  "activity_otherNoName": "Other activity",
+  "@activity_otherNoName": {"description": "Title of an Other activity without a custom name."},
+  "activity_ongoing": "Ongoing",
+  "@activity_ongoing": {"description": "Status of an activity whose timer is running."},
+  "activities_empty": "No activities logged yet.",
+  "@activities_empty": {"description": "Hint on the empty activity list."},
+  "activities_add": "Add activity",
+  "@activities_add": {"description": "Primary button on the empty activity list."},
+  "activities_addTooltip": "Add activity",
+  "@activities_addTooltip": {"description": "Tooltip of the + button on the activity list."},
+  "activityForm_titleNew": "New activity",
+  "@activityForm_titleNew": {"description": "App bar title of the new activity form."},
+  "activityForm_titleEdit": "Edit activity",
+  "@activityForm_titleEdit": {"description": "App bar title of the edit activity form."},
+  "activityForm_save": "Save",
+  "@activityForm_save": {"description": "Save button of the activity form."},
+  "activityForm_typeLabel": "Activity",
+  "@activityForm_typeLabel": {"description": "Heading of the activity type choice."},
+  "activityForm_customNameLabel": "Name of the activity",
+  "@activityForm_customNameLabel": {"description": "Label of the custom name field of an Other activity."},
+  "activityForm_startLabel": "Start",
+  "@activityForm_startLabel": {"description": "Label of the activity start time field."},
+  "activityForm_endLabel": "End",
+  "@activityForm_endLabel": {"description": "Label of the activity end time field."},
+  "activityForm_notesLabel": "Notes",
+  "@activityForm_notesLabel": {"description": "Label of the notes field."},
+  "activityDetail_title": "Activity",
+  "@activityDetail_title": {"description": "App bar title of the activity detail screen."},
+  "activityDetail_edit": "Edit",
+  "@activityDetail_edit": {"description": "Edit button on the activity detail screen."},
+  "activityDetail_delete": "Delete",
+  "@activityDetail_delete": {"description": "Delete button on the activity detail screen."},
+  "activityDetail_missing": "This item no longer exists.",
+  "@activityDetail_missing": {"description": "Shown when an activity cannot be found."},
+  "activityDetail_deleted": "Moved to Recently deleted.",
+  "@activityDetail_deleted": {"description": "Snackbar after deleting an activity."},
+  "activityDetail_status": "Status",
+  "@activityDetail_status": {"description": "Heading of the activity status on the detail screen."},
+  "activityDetail_attachments": "Attachments",
+  "@activityDetail_attachments": {"description": "Heading of the activity's attachments."},
+  "activityDetail_inBin": "This record is in Recently deleted.",
+  "@activityDetail_inBin": {"description": "Shown on the detail screen of an activity that is in Recently deleted (Q-42)."},
+  "timer_symptom": "Symptom",
+  "@timer_symptom": {"description": "Name of a running symptom timer without a description."},
+  "timer_bannerLine": "{title} · started {start} · {elapsed}",
+  "@timer_bannerLine": {"description": "Running timer banner, e.g. Run · started ~6:02 AM IST · 0:34.", "placeholders": {"title": {"type": "String"}, "start": {"type": "String"}, "elapsed": {"type": "String"}}},
+  "timer_stop": "Stop",
+  "@timer_stop": {"description": "Stop button of the running timer banner."},
+  "timer_stopNow": "Stop now",
+  "@timer_stopNow": {"description": "Stop button of a timer that has run for more than 6 hours (PD-18)."},
+  "timer_stillGoing": "Still going?",
+  "@timer_stillGoing": {"description": "Shown on a timer that has run for more than 6 hours (PD-18)."},
+  "timer_setEnd": "Set end time…",
+  "@timer_setEnd": {"description": "Button that asks for an approximate end time of a long-running timer."},
+  "timer_setEndTitle": "Set end time",
+  "@timer_setEndTitle": {"description": "Title of the set-end-time dialog."},
+  "timer_setEndSave": "Save",
+  "@timer_setEndSave": {"description": "Save button of the set-end-time dialog."},
+  "timer_cancel": "Cancel",
+  "@timer_cancel": {"description": "Cancel button of the set-end-time dialog."},
+  "timer_endLabel": "End",
+  "@timer_endLabel": {"description": "Label of the end time field in the set-end-time dialog."},
+  "activityTimer_startTitle": "Start a timer now?",
+  "@activityTimer_startTitle": {"description": "Title of the dialog shown when Starting now is chosen on a saved activity (Q-47)."},
+  "activityTimer_replaceBoth": "This replaces the saved start {start} and end {end} when you save.",
+  "@activityTimer_replaceBoth": {"description": "Says what Save replaces (Q-47).", "placeholders": {"start": {"type": "String"}, "end": {"type": "String"}}},
+  "activityTimer_replaceStart": "This replaces the saved start {start} when you save.",
+  "@activityTimer_replaceStart": {"description": "Says what Save replaces (Q-47).", "placeholders": {"start": {"type": "String"}}},
+  "activityTimer_replaceEnd": "This replaces the saved end {end} when you save.",
+  "@activityTimer_replaceEnd": {"description": "Says what Save replaces (Q-47).", "placeholders": {"end": {"type": "String"}}},
+  "activityTimer_startButton": "Start timer",
+  "@activityTimer_startButton": {"description": "Confirm button of the Start a timer now dialog."},
+  "activityTimer_cancel": "Cancel",
+  "@activityTimer_cancel": {"description": "Cancel button of the Starting now dialogs."},
+  "activityTimer_stopAndStartNew": "Stop it and start new",
+  "@activityTimer_stopAndStartNew": {"description": "Stops this activity and starts a new one on Save."},
+  "activityTimer_startOver": "Start over from now",
+  "@activityTimer_startOver": {"description": "Sets the start to now; the activity keeps running."},
+  "timer_stopNamed": "Stop {name}",
+  "@timer_stopNamed": {"description": "Stop button of a running timer, e.g. Stop Run.", "placeholders": {"name": {"type": "String"}}},
+  "timer_restartNamed": "Restart {name}",
+  "@timer_restartNamed": {"description": "Restart button of a running timer, e.g. Restart Run.", "placeholders": {"name": {"type": "String"}}},
+  "timer_restartTitle": "Restart {name}?",
+  "@timer_restartTitle": {"description": "Title of the Restart dialog.", "placeholders": {"name": {"type": "String"}}},
+  "timer_popupStarted": "Timer started: {title} · {time}",
+  "@timer_popupStarted": {"description": "Home pop-up after a timer was started (Q-49).", "placeholders": {"title": {"type": "String"}, "time": {"type": "String"}}},
+  "timer_popupStopped": "Timer stopped: {title} · {start} – {end}",
+  "@timer_popupStopped": {"description": "Home pop-up after a timer was stopped (Q-49).", "placeholders": {"title": {"type": "String"}, "start": {"type": "String"}, "end": {"type": "String"}}},
+  "timer_popupRestarted": "Timer restarted: {title} · {time}",
+  "@timer_popupRestarted": {"description": "Home pop-up after a timer was restarted (Q-49).", "placeholders": {"title": {"type": "String"}, "time": {"type": "String"}}},
+  "timer_ok": "OK",
+  "@timer_ok": {"description": "OK button of the home pop-ups."},
+  "activity_alreadyRunning": "A {name} timer is already running.",
+  "@activity_alreadyRunning": {"description": "Shown when a second timer of the same activity kind is started (Q-49).", "placeholders": {"name": {"type": "String"}}},
+  "activity_duplicate": "A {name} with the same start and end is already saved.",
+  "@activity_duplicate": {"description": "Shown when an activity would duplicate another one exactly (Q-49).", "placeholders": {"name": {"type": "String"}}},
+  "activity_openIt": "Open it",
+  "@activity_openIt": {"description": "Opens the activity that is already running."},
+  "symptom_notSpecified": "Symptom (not described)",
+  "@symptom_notSpecified": {"description": "Main line of a symptom with no description (D-40)."},
+  "symptom_ongoing": "Ongoing",
+  "@symptom_ongoing": {"description": "Status of a symptom whose timer is running."},
+  "symptom_gone": "Gone {time}",
+  "@symptom_gone": {"description": "Status of a symptom that went away, e.g. Gone ~4:30 PM IST.", "placeholders": {"time": {"type": "String"}}},
+  "symptom_noEnd": "No end time",
+  "@symptom_noEnd": {"description": "Status of a symptom with no end time."},
+  "symptoms_empty": "No symptoms logged yet.",
+  "@symptoms_empty": {"description": "Hint of the empty symptom list."},
+  "symptoms_add": "Add symptom",
+  "@symptoms_add": {"description": "Primary button of the empty symptom list."},
+  "symptoms_addTooltip": "Add symptom",
+  "@symptoms_addTooltip": {"description": "Tooltip of the add button of the symptom list."},
+  "symptomForm_titleNew": "New symptom",
+  "@symptomForm_titleNew": {"description": "Title of the new symptom form."},
+  "symptomForm_titleEdit": "Edit symptom",
+  "@symptomForm_titleEdit": {"description": "Title of the edit symptom form."},
+  "symptomForm_save": "Save",
+  "@symptomForm_save": {"description": "Save button of the symptom form."},
+  "symptomForm_descriptionLabel": "What did you notice?",
+  "@symptomForm_descriptionLabel": {"description": "Label of the symptom description field."},
+  "symptomForm_bodyAreaLabel": "Where on the body",
+  "@symptomForm_bodyAreaLabel": {"description": "Label of the body area field."},
+  "symptomForm_severityLabel": "Severity (1–10)",
+  "@symptomForm_severityLabel": {"description": "Label of the severity field."},
+  "symptomForm_severityNotSet": "Not set",
+  "@symptomForm_severityNotSet": {"description": "Severity choice for no severity."},
+  "symptomForm_startLabel": "Noticed at",
+  "@symptomForm_startLabel": {"description": "Label of the symptom start time."},
+  "symptomForm_endLabel": "Went away at",
+  "@symptomForm_endLabel": {"description": "Label of the symptom end time."},
+  "symptomForm_endHint": "Around what time did you notice it was gone? Blank means still there or unknown.",
+  "@symptomForm_endHint": {"description": "Hint under the end time."},
+  "symptomForm_notesLabel": "Notes",
+  "@symptomForm_notesLabel": {"description": "Label of the symptom notes field."},
+  "symptomForm_remediesHeading": "Remedies taken",
+  "@symptomForm_remediesHeading": {"description": "Heading of the remedies list."},
+  "symptomForm_remediesHint": "Did you do anything to feel better?",
+  "@symptomForm_remediesHint": {"description": "Hint under the remedies heading."},
+  "symptomForm_reliefHeading": "Relief noticed",
+  "@symptomForm_reliefHeading": {"description": "Heading of the relief list."},
+  "symptomForm_reliefHint": "Did you feel any relief?",
+  "@symptomForm_reliefHint": {"description": "Hint under the relief heading."},
+  "symptomForm_addSection": "+ Add a section",
+  "@symptomForm_addSection": {"description": "Button that adds a custom section."},
+  "symptomForm_sectionNameLabel": "Section name",
+  "@symptomForm_sectionNameLabel": {"description": "Label of a custom section name."},
+  "symptomForm_removeSection": "Remove this section",
+  "@symptomForm_removeSection": {"description": "Tooltip of the remove-section button."},
+  "entryList_add": "Add an entry",
+  "@entryList_add": {"description": "Tooltip of the + button of an entry list."},
+  "entryList_remove": "Remove this entry",
+  "@entryList_remove": {"description": "Tooltip of the remove icon of an entry row."},
+  "entryList_textLabel": "What",
+  "@entryList_textLabel": {"description": "Label of the text of an entry row."},
+  "entryList_timeLabel": "Time",
+  "@entryList_timeLabel": {"description": "Label of the time of an entry row."},
+  "symptomDetail_title": "Symptom",
+  "@symptomDetail_title": {"description": "Title of the symptom detail screen."},
+  "symptomDetail_edit": "Edit",
+  "@symptomDetail_edit": {"description": "Edit button of the symptom detail screen."},
+  "symptomDetail_delete": "Delete",
+  "@symptomDetail_delete": {"description": "Delete button of the symptom detail screen."},
+  "symptomDetail_missing": "This item no longer exists.",
+  "@symptomDetail_missing": {"description": "Shown when a symptom cannot be found."},
+  "symptomDetail_deleted": "Moved to Recently deleted.",
+  "@symptomDetail_deleted": {"description": "Snackbar after deleting a symptom."},
+  "symptomDetail_status": "Status",
+  "@symptomDetail_status": {"description": "Heading of the symptom status."},
+  "symptomDetail_attachments": "Attachments",
+  "@symptomDetail_attachments": {"description": "Heading of the symptom's attachments."},
+  "symptomDetail_inBin": "This record is in Recently deleted.",
+  "@symptomDetail_inBin": {"description": "Shown on the detail of a symptom in Recently deleted (Q-42)."},
+  "timer_wentAway": "It went away now",
+  "@timer_wentAway": {"description": "Stop button of a running symptom (Q-51)."},
+  "timer_popupWentAway": "Went away: {title} · {start} – {end}",
+  "@timer_popupWentAway": {"description": "Home pop-up after a symptom timer was stopped (Q-51).", "placeholders": {"title": {"type": "String"}, "start": {"type": "String"}, "end": {"type": "String"}}},
+  "timer_popupSymptomRestarted": "Symptom restarted: {title} · {time}",
+  "@timer_popupSymptomRestarted": {"description": "Home pop-up after a symptom timer was restarted (Q-51).", "placeholders": {"title": {"type": "String"}, "time": {"type": "String"}}},
+  "visitForm_linkedSymptomsHeading": "Linked symptoms",
+  "@visitForm_linkedSymptomsHeading": {"description": "Heading of the symptom picker of the visit form (PD-29)."},
+  "visitForm_noSymptoms": "No symptoms to link yet.",
+  "@visitForm_noSymptoms": {"description": "Shown in the visit form when the profile has no symptom records."},
+  "visitDetail_linkedSymptoms": "Linked symptoms",
+  "@visitDetail_linkedSymptoms": {"description": "Heading of the linked symptoms on the visit detail screen."},
+  "link_symptomInBin": "A symptom in Recently deleted",
+  "@link_symptomInBin": {"description": "Shown for a link to a symptom that is in Recently deleted (Q-42)."},
+  "symptomName_title": "Symptom started · {time}",
+  "@symptomName_title": {"description": "Title of the name dialog after Symptom started now (Q-52).", "placeholders": {"time": {"type": "String"}}},
+  "symptomName_skip": "Skip",
+  "@symptomName_skip": {"description": "Button that leaves the symptom unnamed."},
+  "symptomName_save": "Save",
+  "@symptomName_save": {"description": "Button that saves the typed name."},
+  "timeline_timesShownIn": "Times shown in {zone}",
+  "@timeline_timesShownIn": {"description": "Header of the timeline: the zone its times are shown in (PD-19).", "placeholders": {"zone": {"type": "String"}}},
+  "timeline_startDate": "Start date",
+  "@timeline_startDate": {"description": "Label of the start-date button on the timeline."},
+  "timeline_length1": "1 day",
+  "@timeline_length1": {"description": "Length choice of the timeline (D-24)."},
+  "timeline_length7": "1 week",
+  "@timeline_length7": {"description": "Length choice of the timeline (D-24)."},
+  "timeline_length30": "1 month",
+  "@timeline_length30": {"description": "Length choice of the timeline (D-24)."},
+  "timeline_nothingRecorded": "Nothing recorded",
+  "@timeline_nothingRecorded": {"description": "Shown under a day of the timeline that has no entries."},
+  "timeline_loadFailed": "The timeline could not be loaded.",
+  "@timeline_loadFailed": {"description": "Shown when loading the timeline fails."},
+  "timeline_visitLabel": "Doctor visit",
+  "@timeline_visitLabel": {"description": "Type label of a doctor visit on a timeline line."},
+  "timeline_medicinesLabel": "Medicines",
+  "@timeline_medicinesLabel": {"description": "Type label of a medicine dose on a timeline line."},
+  "timeline_foodLabel": "Food/drink",
+  "@timeline_foodLabel": {"description": "Type label of a food or drink entry on a timeline line."},
+  "timeline_activityLabel": "Activity",
+  "@timeline_activityLabel": {"description": "Type label of an activity on a timeline line."},
+  "timeline_symptomLabel": "Symptom",
+  "@timeline_symptomLabel": {"description": "Type label of a symptom on a timeline line."},
+  "timeline_remedyLabel": "Symptom remedy",
+  "@timeline_remedyLabel": {"description": "Type label of a remedy entry of a symptom."},
+  "timeline_reliefLabel": "Symptom relief",
+  "@timeline_reliefLabel": {"description": "Type label of a relief entry of a symptom."},
+  "timeline_continued": "(continued)",
+  "@timeline_continued": {"description": "In front of a record that began on an earlier day."},
+  "timeline_ongoing": "ongoing",
+  "@timeline_ongoing": {"description": "A timer that is still running."},
+  "timeline_startNotRecorded": "(start not recorded)",
+  "@timeline_startNotRecorded": {"description": "After a record that has only an end time."},
+  "timeline_until": "until {time}",
+  "@timeline_until": {"description": "End of a record that finishes the same day.", "placeholders": {"time": {"type": "String"}}},
+  "timeline_untilNextDay": "→ next day {time}",
+  "@timeline_untilNextDay": {"description": "End of a record that finishes the next day.", "placeholders": {"time": {"type": "String"}}},
+  "timeline_untilLater": "→ {time}",
+  "@timeline_untilLater": {"description": "End of a record that finishes two or more days later; the time carries its date.", "placeholders": {"time": {"type": "String"}}},
+  "timeline_doseSubstitute": "substitute",
+  "@timeline_doseSubstitute": {"description": "A substitute dose item with no Instead of medicine."},
+  "timeline_symptomPlainName": "Symptom",
+  "@timeline_symptomPlainName": {"description": "The name of a symptom the user did not describe, in a sentence."},
+  "timeline_symptomWentAway": "{name} went away",
+  "@timeline_symptomWentAway": {"description": "The end line of a symptom.", "placeholders": {"name": {"type": "String"}}},
+  "timeline_symptomFor": "(for: {name})",
+  "@timeline_symptomFor": {"description": "Which symptom a remedy, relief or section entry belongs to.", "placeholders": {"name": {"type": "String"}}},
+  "timeline_symptomSeverity": "severity {severity}",
+  "@timeline_symptomSeverity": {"description": "Severity of a symptom on its timeline line.", "placeholders": {"severity": {"type": "int"}}},
+  "timeline_untitledSection": "Untitled section",
+  "@timeline_untitledSection": {"description": "Name of a custom symptom section left unnamed."},
+  "timeline_entryNoText": "(no description)",
+  "@timeline_entryNoText": {"description": "A timed symptom entry that has only a time."},
+  "timeline_remediesHeading": "Remedies",
+  "@timeline_remediesHeading": {"description": "Heading of untimed remedy entries inside a symptom line."},
+  "timeline_reliefHeading": "Relief",
+  "@timeline_reliefHeading": {"description": "Heading of untimed relief entries inside a symptom line."},
+  "today_entriesHeading": "Today's entries",
+  "@today_entriesHeading": {"description": "Heading above today's entries on the Today tab (F-19)."},
+
+  "export_timeline": "Timeline",
+  "@export_timeline": {"description": "Checkbox: put the day-by-day timeline into the PDF (Q-55)."},
+  "export_includeAttachments": "Include attachments",
+  "@export_includeAttachments": {"description": "Checkbox on the export screen (D-26, PD-20)."},
+  "export_chooseSomething": "Choose at least one thing to export.",
+  "@export_chooseSomething": {"description": "Shown while no category is ticked (Q-55)."},
+  "export_create": "Create PDF",
+  "@export_create": {"description": "Button that makes the PDF."},
+  "export_stagePlanning": "Planning",
+  "@export_stagePlanning": {"description": "Progress stage 1 (Q-61)."},
+  "export_stageAttachments": "Preparing attachments",
+  "@export_stageAttachments": {"description": "Progress stage 2, only with attachments (Q-61)."},
+  "export_stageTextImages": "Preparing text images",
+  "@export_stageTextImages": {"description": "Progress stage 3 (Q-61)."},
+  "export_stageBuilding": "Building PDF",
+  "@export_stageBuilding": {"description": "Progress stage 4 (Q-61)."},
+  "export_large": "This PDF may be about {size} MB, which can be too large for some phones.",
+  "@export_large": {"description": "Warning above 100 MB of attachments (Q-57).", "placeholders": {"size": {"type": "int"}}},
+  "export_createAnyway": "Create anyway",
+  "@export_createAnyway": {"description": "Button of the large-export dialog."},
+  "export_tooManyPages": "The attached PDFs have more than 100 pages, too many to include. Create the PDF without attachments?",
+  "@export_tooManyPages": {"description": "Warning above 100 attached PDF pages (Q-64)."},
+  "export_createWithoutAttachments": "Create without attachments",
+  "@export_createWithoutAttachments": {"description": "Button of the page-limit dialog."},
+  "export_saved": "PDF saved.",
+  "@export_saved": {"description": "Dialog after the PDF was saved."},
+  "export_ok": "OK",
+  "@export_ok": {"description": "Closes the saved dialog."},
+  "export_cancel": "Cancel",
+  "@export_cancel": {"description": "Cancel button of the export dialogs."},
+  "export_notEncrypted": "This PDF is NOT encrypted. Anyone with the file can read it.",
+  "@export_notEncrypted": {"description": "Warning before every Save and Share (Q-61)."},
+  "export_continue": "Continue",
+  "@export_continue": {"description": "Button of the not-encrypted warning."},
+  "export_save": "Save",
+  "@export_save": {"description": "Opens the system save dialog."},
+  "export_share": "Share",
+  "@export_share": {"description": "Opens the system share sheet."},
+  "export_saveFailed": "Couldn't save the file.",
+  "@export_saveFailed": {"description": "Saving failed (Q-61, EC-EXP-05)."},
+  "export_shareFailed": "Couldn't share the file.",
+  "@export_shareFailed": {"description": "Sharing failed (Q-61)."},
+  "export_pagePreview": "Page 1 of the PDF",
+  "@export_pagePreview": {"description": "Screen-reader label of the preview."},
+  "export_errorMemory": "Too many attachments to include. Try without attachments or a shorter period.",
+  "@export_errorMemory": {"description": "E-PDF-501."},
+  "export_errorTextImages": "Couldn't create the PDF. Please keep the app open while it is being created.",
+  "@export_errorTextImages": {"description": "E-PDF-502."},
+  "export_errorUnsafeText": "Couldn't create the PDF. Please try again.",
+  "@export_errorUnsafeText": {"description": "E-PDF-503."},
+  "export_errorStorage": "Out of space. Clear some storage and retry.",
+  "@export_errorStorage": {"description": "E-PDF-504."},
+  "export_errorOther": "Couldn't create the PDF. A file may be damaged. Please try again a couple of times.",
+  "@export_errorOther": {"description": "E-PDF-505."},
+
+  "pdf_untilNextDay": "until next day {time}",
+  "@pdf_untilNextDay": {"description": "PDF timeline: end of a record that finishes the next day (Q-58).", "placeholders": {"time": {"type": "String"}}},
+  "pdf_untilLater": "until {time}",
+  "@pdf_untilLater": {"description": "PDF timeline: end of a record that finishes two or more days later (Q-58).", "placeholders": {"time": {"type": "String"}}},
+  "pdf_title": "Everkept",
+  "@pdf_title": {"description": "Title of the PDF report."},
+  "pdf_profile": "Profile: {name}",
+  "@pdf_profile": {"description": "PDF header.", "placeholders": {"name": {"type": "String"}}},
+  "pdf_dateOfBirth": "Date of birth: {date}",
+  "@pdf_dateOfBirth": {"description": "PDF header.", "placeholders": {"date": {"type": "String"}}},
+  "pdf_doctorNotes": "Notes for doctor: {notes}",
+  "@pdf_doctorNotes": {"description": "PDF header.", "placeholders": {"notes": {"type": "String"}}},
+  "pdf_period": "Period: {from} – {to}",
+  "@pdf_period": {"description": "PDF header, several days.", "placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
+  "pdf_periodOneDay": "Period: {date}",
+  "@pdf_periodOneDay": {"description": "PDF header, one day.", "placeholders": {"date": {"type": "String"}}},
+  "pdf_categories": "Included: {names}",
+  "@pdf_categories": {"description": "PDF header.", "placeholders": {"names": {"type": "String"}}},
+  "pdf_generated": "Generated: {dateTime}",
+  "@pdf_generated": {"description": "PDF header.", "placeholders": {"dateTime": {"type": "String"}}},
+  "pdf_timesShownIn": "Times shown in {abbreviation} ({zone})",
+  "@pdf_timesShownIn": {"description": "PDF header (PD-19).", "placeholders": {"abbreviation": {"type": "String"}, "zone": {"type": "String"}}},
+  "pdf_disclaimer": "All information was entered by the patient. Times are the patient's estimates. This is not a medical document.",
+  "@pdf_disclaimer": {"description": "PDF header (02_FEATURES.md section 13)."},
+  "pdf_footer": "Page {page} of {pages} · Generated by Everkept",
+  "@pdf_footer": {"description": "Footer of every PDF page.", "placeholders": {"page": {"type": "String"}, "pages": {"type": "String"}}},
+  "pdf_sectionMedicineDoses": "Medicine doses",
+  "@pdf_sectionMedicineDoses": {"description": "PDF section (Q-55)."},
+  "pdf_sectionAttachments": "Attachments",
+  "@pdf_sectionAttachments": {"description": "PDF appendix heading."},
+  "pdf_field": "{label}: {value}",
+  "@pdf_field": {"description": "A field line of the PDF.", "placeholders": {"label": {"type": "String"}, "value": {"type": "String"}}},
+  "pdf_fieldReason": "Reason",
+  "@pdf_fieldReason": {"description": "PDF field."},
+  "pdf_fieldHospital": "Hospital / clinic",
+  "@pdf_fieldHospital": {"description": "PDF field."},
+  "pdf_fieldDoctor": "Doctor",
+  "@pdf_fieldDoctor": {"description": "PDF field."},
+  "pdf_fieldVisitTime": "Visit time",
+  "@pdf_fieldVisitTime": {"description": "PDF field."},
+  "pdf_fieldLinkedSymptoms": "Linked symptoms",
+  "@pdf_fieldLinkedSymptoms": {"description": "PDF field."},
+  "pdf_fieldMedicinesPrescribed": "Medicines prescribed",
+  "@pdf_fieldMedicinesPrescribed": {"description": "PDF field."},
+  "pdf_fieldNotes": "Notes",
+  "@pdf_fieldNotes": {"description": "PDF field."},
+  "pdf_fieldForm": "Form",
+  "@pdf_fieldForm": {"description": "PDF field."},
+  "pdf_fieldAmountPerDose": "Amount per dose",
+  "@pdf_fieldAmountPerDose": {"description": "PDF field."},
+  "pdf_fieldPrescribed": "Prescribed by a doctor",
+  "@pdf_fieldPrescribed": {"description": "PDF field."},
+  "pdf_fieldPrescribedAtVisit": "Prescribed at visit",
+  "@pdf_fieldPrescribedAtVisit": {"description": "PDF field."},
+  "pdf_fieldCourse": "Course",
+  "@pdf_fieldCourse": {"description": "PDF field."},
+  "pdf_fieldStatus": "Status",
+  "@pdf_fieldStatus": {"description": "PDF field."},
+  "pdf_fieldSchedule": "Schedule",
+  "@pdf_fieldSchedule": {"description": "PDF field."},
+  "pdf_fieldBodyArea": "Where on the body",
+  "@pdf_fieldBodyArea": {"description": "PDF field."},
+  "pdf_fieldSeverity": "Severity",
+  "@pdf_fieldSeverity": {"description": "PDF field."},
+  "pdf_fieldNoticed": "Noticed at",
+  "@pdf_fieldNoticed": {"description": "PDF field."},
+  "pdf_fieldWentAway": "Went away at",
+  "@pdf_fieldWentAway": {"description": "PDF field."},
+  "pdf_fieldRemedies": "Remedies taken",
+  "@pdf_fieldRemedies": {"description": "PDF field."},
+  "pdf_fieldRelief": "Relief noticed",
+  "@pdf_fieldRelief": {"description": "PDF field."},
+  "pdf_dateRange": "{from} – {to}",
+  "@pdf_dateRange": {"description": "A course's dates.", "placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
+  "pdf_dateFrom": "from {date}",
+  "@pdf_dateFrom": {"description": "A course with a start date only.", "placeholders": {"date": {"type": "String"}}},
+  "pdf_timeRange": "{from} – {to}",
+  "@pdf_timeRange": {"description": "A start and an end time.", "placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
+  "pdf_medicineRecord": "Medicine",
+  "@pdf_medicineRecord": {"description": "Record type in a medicine course's caption (Q-55)."},
+  "pdf_caption": "{fileName} · {label} · {record} · {date}",
+  "@pdf_caption": {"description": "Caption of an attachment in the appendix.", "placeholders": {"fileName": {"type": "String"}, "label": {"type": "String"}, "record": {"type": "String"}, "date": {"type": "String"}}},
+  "pdf_captionPage": "{caption} · Page {page} of {pages}",
+  "@pdf_captionPage": {"description": "Caption on a page of an attached PDF (Q-57).", "placeholders": {"caption": {"type": "String"}, "page": {"type": "int"}, "pages": {"type": "int"}}},
+  "pdf_attachmentProtected": "Password-protected PDF, not included. View it in the Everkept app.",
+  "@pdf_attachmentProtected": {"description": "A password-protected PDF attachment."},
+  "pdf_attachmentUnreadable": "Attachment could not be included (file can't be read)",
+  "@pdf_attachmentUnreadable": {"description": "A missing or damaged attachment (Q-57)."},
+  "settings_backup": "Back up to file",
+  "@settings_backup": {"description": "Settings row that opens the backup screen."},
+  "backup_title": "Back up to file",
+  "@backup_title": {"description": "Title of the backup screen."},
+  "backup_profileCount": "{count, plural, =1{1 profile} other{{count} profiles}}",
+  "@backup_profileCount": {"description": "Profiles in the backup.", "placeholders": {"count": {"type": "int"}}},
+  "backup_recordCount": "{count, plural, =1{1 record} other{{count} records}}",
+  "@backup_recordCount": {"description": "Records in the backup.", "placeholders": {"count": {"type": "int"}}},
+  "backup_attachmentCount": "{count, plural, =1{1 attachment} other{{count} attachments}}",
+  "@backup_attachmentCount": {"description": "Attachments in the backup.", "placeholders": {"count": {"type": "int"}}},
+  "backup_sizeWithout": "Size without attachments: about {size}",
+  "@backup_sizeWithout": {"description": "Estimated backup size.", "placeholders": {"size": {"type": "String"}}},
+  "backup_sizeWith": "Size with attachments: about {size}",
+  "@backup_sizeWith": {"description": "Estimated backup size.", "placeholders": {"size": {"type": "String"}}},
+  "backup_sizeKb": "{value} KB",
+  "@backup_sizeKb": {"description": "A size in kilobytes.", "placeholders": {"value": {"type": "int"}}},
+  "backup_sizeMb": "{value} MB",
+  "@backup_sizeMb": {"description": "A size in megabytes.", "placeholders": {"value": {"type": "String"}}},
+  "backup_includeAttachments": "Include attachments",
+  "@backup_includeAttachments": {"description": "Checkbox on the backup screen."},
+  "backup_password": "Backup password",
+  "@backup_password": {"description": "Field label."},
+  "backup_passwordConfirm": "Confirm password",
+  "@backup_passwordConfirm": {"description": "Field label."},
+  "backup_passwordTooShort": "Use at least 8 characters.",
+  "@backup_passwordTooShort": {"description": "Password error."},
+  "backup_passwordMismatch": "The passwords don't match.",
+  "@backup_passwordMismatch": {"description": "Password error."},
+  "backup_forgetWarning": "If you forget this password the backup cannot be opened. We cannot recover it.",
+  "@backup_forgetWarning": {"description": "Warning under the password."},
+  "backup_uninstallNote": "If you uninstall the app, your data is erased unless you have a backup.",
+  "@backup_uninstallNote": {"description": "Note on the backup screen."},
+  "backup_strongPasswordNote": "Use a strong password. Anyone with the file can try to guess it.",
+  "@backup_strongPasswordNote": {"description": "Note on the backup screen."},
+  "backup_create": "Create backup",
+  "@backup_create": {"description": "Button."},
+  "backup_creating": "Creating the backup",
+  "@backup_creating": {"description": "Progress text."},
+  "backup_ready": "Your backup is ready. You can save it or share it once.",
+  "@backup_ready": {"description": "Shown with Save and Share."},
+  "backup_saved": "Backup saved.",
+  "@backup_saved": {"description": "Dialog after saving."},
+  "backup_ok": "OK",
+  "@backup_ok": {"description": "Dialog button."},
+  "backup_noSpace": "Not enough storage space. Nothing was changed.",
+  "@backup_noSpace": {"description": "E-BAK-604."},
+
+  "settings_restore": "Restore from file",
+  "@settings_restore": {"description": "Restore: restore."},
+  "keyUnreadable_restore": "Restore from a backup file",
+  "@keyUnreadable_restore": {"description": "Restore: restore."},
+  "restore_title": "Restore from file",
+  "@restore_title": {"description": "Restore: title."},
+  "restore_pickText": "Choose a backup file. Nothing changes until you confirm.",
+  "@restore_pickText": {"description": "Restore: pickText."},
+  "restore_pickFile": "Choose file",
+  "@restore_pickFile": {"description": "Restore: pickFile."},
+  "restore_pickAnother": "Choose another file",
+  "@restore_pickAnother": {"description": "Restore: pickAnother."},
+  "restore_continue": "Continue",
+  "@restore_continue": {"description": "Restore: continue."},
+  "restore_working": "Please keep the app open",
+  "@restore_working": {"description": "Restore: working."},
+  "restore_damaged": "Wrong password or damaged file",
+  "@restore_damaged": {"description": "Restore: damaged."},
+  "restore_newerVersion": "This backup was made by a newer version of the app. Please update the app first.",
+  "@restore_newerVersion": {"description": "Restore: newerVersion."},
+  "restore_incomplete": "The backup file is incomplete",
+  "@restore_incomplete": {"description": "Restore: incomplete."},
+  "restore_madeOn": "Backup made on {date}",
+  "@restore_madeOn": {"description": "Restore: madeOn.", "placeholders": {"date": {"type": "String"}}},
+  "restore_visitCount": "{count, plural, =1{1 doctor visit} other{{count} doctor visits}}",
+  "@restore_visitCount": {"description": "Restore: visitCount.", "placeholders": {"count": {"type": "int"}}},
+  "restore_medicineCount": "{count, plural, =1{1 medicine} other{{count} medicines}}",
+  "@restore_medicineCount": {"description": "Restore: medicineCount.", "placeholders": {"count": {"type": "int"}}},
+  "restore_doseCount": "{count, plural, =1{1 medicine dose} other{{count} medicine doses}}",
+  "@restore_doseCount": {"description": "Restore: doseCount.", "placeholders": {"count": {"type": "int"}}},
+  "restore_foodCount": "{count, plural, =1{1 food or drink entry} other{{count} food and drink entries}}",
+  "@restore_foodCount": {"description": "Restore: foodCount.", "placeholders": {"count": {"type": "int"}}},
+  "restore_activityCount": "{count, plural, =1{1 activity} other{{count} activities}}",
+  "@restore_activityCount": {"description": "Restore: activityCount.", "placeholders": {"count": {"type": "int"}}},
+  "restore_symptomCount": "{count, plural, =1{1 symptom} other{{count} symptoms}}",
+  "@restore_symptomCount": {"description": "Restore: symptomCount.", "placeholders": {"count": {"type": "int"}}},
+  "restore_withAttachments": "Attachments are included",
+  "@restore_withAttachments": {"description": "Restore: withAttachments."},
+  "restore_withoutAttachments": "Attachments are not included",
+  "@restore_withoutAttachments": {"description": "Restore: withoutAttachments."},
+  "restore_merge": "Merge",
+  "@restore_merge": {"description": "Restore: merge."},
+  "restore_replace": "Replace",
+  "@restore_replace": {"description": "Restore: replace."},
+  "restore_cancel": "Cancel",
+  "@restore_cancel": {"description": "Restore: cancel."},
+  "restore_replaceWarning": "Everything on this phone will be replaced by the backup.",
+  "@restore_replaceWarning": {"description": "Restore: replaceWarning."},
+  "restore_typeReplace": "Type REPLACE to confirm",
+  "@restore_typeReplace": {"description": "Restore: typeReplace."},
+  "restore_replaceEverything": "Replace everything",
+  "@restore_replaceEverything": {"description": "Restore: replaceEverything."},
+  "restore_noDuplicates": "No duplicates found. {count, plural, =1{1 item} other{{count} items}} will be added.",
+  "@restore_noDuplicates": {"description": "Restore: noDuplicates.", "placeholders": {"count": {"type": "int"}}},
+  "restore_noDuplicatesWithAttachments": "No duplicates found. {count, plural, =1{1 item} other{{count} items}} will be added, and {attachments, plural, =1{1 attachment} other{{attachments} attachments}}.",
+  "@restore_noDuplicatesWithAttachments": {"description": "Restore: noDuplicatesWithAttachments.", "placeholders": {"count": {"type": "int"}, "attachments": {"type": "int"}}},
+  "restore_duplicatesFound": "{count, plural, =1{1 possible duplicate} other{{count} possible duplicates}} found.",
+  "@restore_duplicatesFound": {"description": "Restore: duplicatesFound.", "placeholders": {"count": {"type": "int"}}},
+  "restore_keepAll": "Keep all (both copies)",
+  "@restore_keepAll": {"description": "Restore: keepAll."},
+  "restore_reviewOneByOne": "Review one by one",
+  "@restore_reviewOneByOne": {"description": "Restore: reviewOneByOne."},
+  "restore_review": "Review duplicates",
+  "@restore_review": {"description": "Restore: review."},
+  "restore_compare": "Compare",
+  "@restore_compare": {"description": "Restore: compare."},
+  "restore_selectAll": "Select all",
+  "@restore_selectAll": {"description": "Restore: selectAll."},
+  "restore_select": "Select duplicate {number}",
+  "@restore_select": {"description": "Restore: select.", "placeholders": {"number": {"type": "int"}}},
+  "restore_usePhone": "Use phone version",
+  "@restore_usePhone": {"description": "Restore: usePhone."},
+  "restore_useBackup": "Use backup version",
+  "@restore_useBackup": {"description": "Restore: useBackup."},
+  "restore_keepBoth": "Keep both",
+  "@restore_keepBoth": {"description": "Restore: keepBoth."},
+  "restore_keepVersion": "Keep this version",
+  "@restore_keepVersion": {"description": "Restore: keepVersion."},
+  "restore_notDecided": "Not decided",
+  "@restore_notDecided": {"description": "Restore: notDecided."},
+  "restore_answerPhone": "Phone version",
+  "@restore_answerPhone": {"description": "Restore: answerPhone."},
+  "restore_answerBackup": "Backup version",
+  "@restore_answerBackup": {"description": "Restore: answerBackup."},
+  "restore_onThisPhone": "On this phone",
+  "@restore_onThisPhone": {"description": "Restore: onThisPhone."},
+  "restore_fromBackup": "From backup file",
+  "@restore_fromBackup": {"description": "Restore: fromBackup."},
+  "restore_differs": "{label} (different)",
+  "@restore_differs": {"description": "Restore: differs.", "placeholders": {"label": {"type": "String"}}},
+  "restore_result": "Added {added} · Replaced {replaced} · Skipped {skipped}",
+  "@restore_result": {"description": "Restore: result.", "placeholders": {"added": {"type": "int"}, "replaced": {"type": "int"}, "skipped": {"type": "int"}}},
+  "restore_resultAttachments": "Attachments added: {count}",
+  "@restore_resultAttachments": {"description": "Restore: resultAttachments.", "placeholders": {"count": {"type": "int"}}},
+  "restore_done": "Done",
+  "@restore_done": {"description": "Restore: done."},
+  "restore_profileDiffers": "This profile has different details in the backup.",
+  "@restore_profileDiffers": {"description": "Restore: profileDiffers."},
+  "restore_samePersonQuestion": "A profile with the same name and date of birth is on this phone.",
+  "@restore_samePersonQuestion": {"description": "Restore: samePersonQuestion."},
+  "restore_samePerson": "Same person (merge into existing)",
+  "@restore_samePerson": {"description": "Restore: samePerson."},
+  "restore_differentPerson": "Different person (add as new profile)",
+  "@restore_differentPerson": {"description": "Restore: differentPerson."},
+  "restore_profileInBin": "The profile {name} from the backup is in Recently deleted on this phone.",
+  "@restore_profileInBin": {"description": "Restore: profileInBin.", "placeholders": {"name": {"type": "String"}}},
+  "restore_cancelRestoreFirst": "Cancel and restore it first",
+  "@restore_cancelRestoreFirst": {"description": "Restore: cancelRestoreFirst."},
+  "restore_addAsNew": "Add as new profile",
+  "@restore_addAsNew": {"description": "Restore: addAsNew."},
+  "restore_nameUsed": "The name {name} is already used. Enter another name.",
+  "@restore_nameUsed": {"description": "Restore: nameUsed.", "placeholders": {"name": {"type": "String"}}},
+  "restore_sameName": "Both profiles have the same name. Choose which one to rename.",
+  "@restore_sameName": {"description": "Restore: sameName."},
+  "restore_renameBackup": "Rename the profile from the backup",
+  "@restore_renameBackup": {"description": "Restore: renameBackup."},
+  "restore_renamePhone": "Rename the profile on this phone",
+  "@restore_renamePhone": {"description": "Restore: renamePhone."},
+  "restore_newName": "New name",
+  "@restore_newName": {"description": "Restore: newName."},
+  "restore_useName": "Use this name",
+  "@restore_useName": {"description": "Restore: useName."},
+  "restore_enterNewName": "Enter a new name",
+  "@restore_enterNewName": {"description": "Restore: enterNewName."},
+  "restore_nameInvalid": "Use 1 to 40 letters, with single spaces between words.",
+  "@restore_nameInvalid": {"description": "Restore: nameInvalid."},
+  "restore_nameTaken": "This name is already used.",
+  "@restore_nameTaken": {"description": "Restore: nameTaken."},
+  "restore_notSet": "Not set",
+  "@restore_notSet": {"description": "Restore: notSet."},
+  "restore_linkedElsewhere": "A record that is not shown here",
+  "@restore_linkedElsewhere": {"description": "Restore: linkedElsewhere."},
+  "restore_profileName": "Name",
+  "@restore_profileName": {"description": "Restore: profileName."},
+  "restore_profileBirthDate": "Date of birth",
+  "@restore_profileBirthDate": {"description": "Restore: profileBirthDate."},
+  "restore_profileNotes": "Notes for doctor",
+  "@restore_profileNotes": {"description": "Restore: profileNotes."},
+  "restore_fieldStart": "Start",
+  "@restore_fieldStart": {"description": "Restore: fieldStart."},
+  "restore_fieldEnd": "End",
+  "@restore_fieldEnd": {"description": "Restore: fieldEnd."},
+  "restore_fieldRecorded": "Recorded",
+  "@restore_fieldRecorded": {"description": "Restore: fieldRecorded."},
+  "restore_fieldMedicine": "Medicine",
+  "@restore_fieldMedicine": {"description": "Restore: fieldMedicine."},
+  "restore_fieldWhat": "What",
+  "@restore_fieldWhat": {"description": "Restore: fieldWhat."},
+  "restore_fieldActivity": "Activity",
+  "@restore_fieldActivity": {"description": "Restore: fieldActivity."},
+  "restore_fieldCustomName": "Name",
+  "@restore_fieldCustomName": {"description": "Restore: fieldCustomName."},
+  "restore_fieldBodyArea": "Where on the body",
+  "@restore_fieldBodyArea": {"description": "Restore: fieldBodyArea."},
+  "restore_fieldSeverity": "Severity",
+  "@restore_fieldSeverity": {"description": "Restore: fieldSeverity."},
+  "restore_fieldRemedy": "Remedy",
+  "@restore_fieldRemedy": {"description": "Restore: fieldRemedy."},
+  "restore_fieldRelief": "Relief",
+  "@restore_fieldRelief": {"description": "Restore: fieldRelief."},
+  "restore_fieldSection": "Section",
+  "@restore_fieldSection": {"description": "Restore: fieldSection."},
+  "restore_fieldAttachment": "Attachment",
+  "@restore_fieldAttachment": {"description": "Restore: fieldAttachment."},
+  "restore_typeVisit": "Doctor visit",
+  "@restore_typeVisit": {"description": "Restore: typeVisit."},
+  "restore_typeMedicine": "Medicine",
+  "@restore_typeMedicine": {"description": "Restore: typeMedicine."},
+  "restore_typeDose": "Medicine dose",
+  "@restore_typeDose": {"description": "Restore: typeDose."},
+  "restore_typeFood": "Food or drink",
+  "@restore_typeFood": {"description": "Restore: typeFood."},
+  "restore_typeActivity": "Activity",
+  "@restore_typeActivity": {"description": "Restore: typeActivity."},
+  "restore_typeSymptom": "Symptom",
+  "@restore_typeSymptom": {"description": "Restore: typeSymptom."},
+  "notif_timersChannelName": "Timers",
+  "@notif_timersChannelName": {"description": "Name of the Timers notification channel in Android's notification settings."},
+  "notif_timersChannelDescription": "Shows a running timer, with a Stop button.",
+  "@notif_timersChannelDescription": {"description": "What the Timers notification channel is for."},
+  "notif_remindersChannelName": "Reminders",
+  "@notif_remindersChannelName": {"description": "Name of the Reminders notification channel in Android's notification settings."},
+  "notif_remindersChannelDescription": "Medicine, water, food, sleep and exercise reminders.",
+  "@notif_remindersChannelDescription": {"description": "What the Reminders notification channel is for."},
+  "notif_timerRunning": "Timer running",
+  "@notif_timerRunning": {"description": "Generic title of the ongoing notification of a running timer (PD-11)."},
+  "notif_stopAction": "Stop",
+  "@notif_stopAction": {"description": "Label of the Stop button on the notification of a running timer."},
+  "notif_reminderGeneric": "Everkept reminder",
+  "@notif_reminderGeneric": {"description": "Generic title of a reminder notification (PD-11)."},
+  "notif_waterKeepGoing": "Open Everkept to keep water reminders going",
+  "@notif_waterKeepGoing": {"description": "Text of the last water reminder of the rolling 36-hour window (D-42)."},
+  "notif_permTitle": "Show running timers in the notification shade?",
+  "@notif_permTitle": {"description": "Title of the explanation shown before Android asks for the notification permission."},
+  "notif_permBody": "Everkept can show a notification while a timer runs, with a Stop button. Without it the timers still work. You can change this later in Android Settings, under Apps, Everkept, Notifications.",
+  "@notif_permBody": {"description": "Explanation shown before Android asks for the notification permission; also says where to change it later."},
+  "notif_permAllow": "Allow",
+  "@notif_permAllow": {"description": "Button that goes on to Android's notification permission dialog."},
+  "notif_permTimerDenied": "Notifications are off, so the timer shows only in the app. Turn them on in Android Settings, under Apps, Everkept, Notifications, then in this app's Settings.",
+  "@notif_permTimerDenied": {"description": "Shown when the user refused notifications for a running timer."},
+  "notif_permNotNow": "Not now",
+  "@notif_permNotNow": {"description": "Button that closes the notification permission explanation without asking Android."},
+  "settings_notifSection": "Notifications",
+  "@settings_notifSection": {"description": "Heading of the notification settings in Settings."},
+  "settings_notifMasterSwitch": "Notifications",
+  "@settings_notifMasterSwitch": {"description": "Master switch in Settings: all reminders and timer notifications."},
+  "settings_notifMasterHint": "Off: no reminder or timer notification at all. Your reminders keep their own on/off.",
+  "@settings_notifMasterHint": {"description": "Hint under the Notifications master switch."},
+  "reminders_masterOff": "Notifications are off in Settings",
+  "@reminders_masterOff": {"description": "Banner of the Reminders list while the Settings master switch is off."},
+  "settings_notifBlockedNote": "Android is blocking notifications for Everkept.",
+  "@settings_notifBlockedNote": {"description": "Note in Settings while Android blocks the app's notifications."},
+  "settings_notifBlockedButton": "Open Android settings",
+  "@settings_notifBlockedButton": {"description": "Button that opens Android's notification page for the app."},
+  "settings_notifDetailsSwitch": "Show details in notifications",
+  "@settings_notifDetailsSwitch": {"description": "Switch in Settings: notifications show timer names and reminder texts."},
+  "settings_notifDetailsHint": "Off: notifications only say that a timer or reminder is on.",
+  "@settings_notifDetailsHint": {"description": "Hint under the Show details switch."},
+  "settings_notifDetailsWarnTitle": "Show details in notifications?",
+  "@settings_notifDetailsWarnTitle": {"description": "Title of the warning shown when the Show details switch is turned on."},
+  "settings_notifDetailsWarnBody": "Notifications will then show the names of your timers and the text of your reminders, for example medicine names. Anyone who sees your notification shade can read them.",
+  "@settings_notifDetailsWarnBody": {"description": "Warning shown when the Show details switch is turned on."},
+  "settings_notifDetailsWarnConfirm": "Show details",
+  "@settings_notifDetailsWarnConfirm": {"description": "Button that confirms turning on details in notifications."},
+  "settings_notifDetailsWarnCancel": "Keep them hidden",
+  "@settings_notifDetailsWarnCancel": {"description": "Button that keeps notification details off."},
+  "notif_medicineTake": "Take {medicine}",
+  "@notif_medicineTake": {"description": "Detailed title of a medicine reminder (only with Show details on).", "placeholders": {"medicine": {"type": "String"}}},
+  "notif_waterReminder": "Time to drink water",
+  "@notif_waterReminder": {"description": "Detailed title of a water reminder (only with Show details on)."},
+  "notif_foodReminder": "Time to eat",
+  "@notif_foodReminder": {"description": "Detailed title of a food reminder (only with Show details on)."},
+  "notif_sleepReminder": "Time to get ready for bed",
+  "@notif_sleepReminder": {"description": "Detailed title of the sleep reminder (only with Show details on)."},
+  "notif_exerciseReminder": "Time to exercise",
+  "@notif_exerciseReminder": {"description": "Detailed title of the exercise reminder (only with Show details on)."},
+  "medicineForm_remindMe": "Remind me",
+  "@medicineForm_remindMe": {"description": "Switch on a schedule row of the medicine form: remind at that time every day."},
+  "medicineForm_remindHint": "Pick a time or a time of day to get a reminder",
+  "@medicineForm_remindHint": {"description": "Hint under the disabled Remind me switch of a row with no time."},
+  "notif_permReminderTitle": "Allow reminders?",
+  "@notif_permReminderTitle": {"description": "Title of the explanation shown before Android asks for the notification permission for a reminder."},
+  "notif_permReminderBody": "Everkept needs to show notifications to remind you. If you do not allow it, the reminder is saved switched off. You can change this later in Android Settings, under Apps, Everkept, Notifications.",
+  "@notif_permReminderBody": {"description": "Explanation shown before Android asks for the notification permission for a reminder."},
+  "reminders_savedOff": "Notifications are off, so the reminder was saved switched off. Turn them on in Android Settings, under Apps, Everkept, Notifications, then in this app's Settings.",
+  "@reminders_savedOff": {"description": "Message when a reminder was saved without the notification permission."},
+  "reminders_empty": "No reminders yet. Tap + to add one.",
+  "@reminders_empty": {"description": "Empty Reminders list."},
+  "reminders_add": "Add a reminder",
+  "@reminders_add": {"description": "Tooltip of the + button of the Reminders list."},
+  "reminders_notificationsOff": "Notifications are off for Everkept. Turn them on in Android Settings, under Apps, Everkept, Notifications, then in this app's Settings, to get reminders.",
+  "@reminders_notificationsOff": {"description": "Banner of the Reminders list when the notification permission is missing."},
+  "reminders_typeMedicine": "Medicine",
+  "@reminders_typeMedicine": {"description": "Name of the medicine reminder type."},
+  "reminders_typeWater": "Water",
+  "@reminders_typeWater": {"description": "Name of the water reminder type."},
+  "reminders_typeFood": "Meal",
+  "@reminders_typeFood": {"description": "Name of the food reminder type."},
+  "reminders_typeSleep": "Bedtime",
+  "@reminders_typeSleep": {"description": "Name of the sleep reminder type."},
+  "reminders_typeExercise": "Exercise",
+  "@reminders_typeExercise": {"description": "Name of the exercise reminder type."},
+  "reminders_medicineHint": "Change it in the medicine's schedule.",
+  "@reminders_medicineHint": {"description": "Hint on a medicine reminder in the Reminders list."},
+  "reminders_everyDay": "Every day",
+  "@reminders_everyDay": {"description": "Weekday summary when every day is on."},
+  "reminders_day0": "Mon",
+  "@reminders_day0": {"description": "Short name of weekday 1 (Monday is 1)."},
+  "reminders_day1": "Tue",
+  "@reminders_day1": {"description": "Short name of weekday 2 (Monday is 1)."},
+  "reminders_day2": "Wed",
+  "@reminders_day2": {"description": "Short name of weekday 3 (Monday is 1)."},
+  "reminders_day3": "Thu",
+  "@reminders_day3": {"description": "Short name of weekday 4 (Monday is 1)."},
+  "reminders_day4": "Fri",
+  "@reminders_day4": {"description": "Short name of weekday 5 (Monday is 1)."},
+  "reminders_day5": "Sat",
+  "@reminders_day5": {"description": "Short name of weekday 6 (Monday is 1)."},
+  "reminders_day6": "Sun",
+  "@reminders_day6": {"description": "Short name of weekday 7 (Monday is 1)."},
+  "reminders_waterSummary": "Every {minutes} min, {from} to {to}",
+  "@reminders_waterSummary": {"description": "Summary of a water reminder.", "placeholders": {"minutes": {"type": "int"}, "from": {"type": "String"}, "to": {"type": "String"}}},
+  "reminders_preciseTitle": "Precise reminders",
+  "@reminders_preciseTitle": {"description": "Switch in the Reminders list: exact alarm times."},
+  "reminders_preciseHint": "Reminders arrive at the exact minute. This needs Android's Alarms and reminders permission.",
+  "@reminders_preciseHint": {"description": "Hint under the Precise reminders switch."},
+  "reminders_preciseExplainTitle": "Allow exact alarms?",
+  "@reminders_preciseExplainTitle": {"description": "Title of the explanation before Android's Alarms and reminders screen."},
+  "reminders_preciseExplainBody": "To be on time to the minute, Android needs you to allow Alarms and reminders for Everkept on the next screen. Without it, reminders can be a few minutes late.",
+  "@reminders_preciseExplainBody": {"description": "Explanation before Android's Alarms and reminders screen."},
+  "reminders_preciseDenied": "Exact alarms are not allowed, so reminders stay approximate.",
+  "@reminders_preciseDenied": {"description": "Message when the exact alarm permission was not given."},
+  "reminderForm_newTitle": "New reminder",
+  "@reminderForm_newTitle": {"description": "Title of the new reminder form."},
+  "reminderForm_editTitle": "Edit reminder",
+  "@reminderForm_editTitle": {"description": "Title of the edit reminder form."},
+  "reminderForm_label": "Name (optional)",
+  "@reminderForm_label": {"description": "Label field of the reminder form."},
+  "reminderForm_time": "Time",
+  "@reminderForm_time": {"description": "Time row of the reminder form."},
+  "reminderForm_windowStart": "First reminder",
+  "@reminderForm_windowStart": {"description": "Water window start row."},
+  "reminderForm_windowEnd": "Last reminder",
+  "@reminderForm_windowEnd": {"description": "Water window end row."},
+  "reminderForm_interval": "Every (minutes, 15 to 120)",
+  "@reminderForm_interval": {"description": "Water interval field."},
+  "reminderForm_days": "Days",
+  "@reminderForm_days": {"description": "Weekdays heading of the reminder form."},
+  "reminderForm_enabled": "Switched on",
+  "@reminderForm_enabled": {"description": "Switch of the reminder form."},
+  "reminderForm_save": "Save",
+  "reminderForm_saving": "Saving…",
+  "@reminderForm_saving": {"description": "Save button of the reminder form while it saves (disabled)."},
+  "@reminderForm_save": {"description": "Save button of the reminder form."},
+  "reminderForm_medicines": "Medicines",
+  "@reminderForm_medicines": {"description": "Heading of the medicine checkboxes in the medicine reminder form."},
+  "reminderForm_medicineStopped": "Stopped",
+  "@reminderForm_medicineStopped": {"description": "Mark on a stopped medicine in the medicine reminder form."},
+  "reminderForm_noMedicines": "No saved medicines yet. Add one in Medicines first.",
+  "@reminderForm_noMedicines": {"description": "Shown in the medicine reminder form when the profile has no saved medicine."},
+  "reminderForm_errorNoMedicine": "Tick at least one medicine.",
+  "@reminderForm_errorNoMedicine": {"description": "Message when a medicine reminder is saved with no medicine ticked."},
+  "reminderForm_deleting": "Deleting…",
+  "@reminderForm_deleting": {"description": "Overlay text while a reminder is being deleted."},
+  "reminderForm_delete": "Delete reminder",
+  "@reminderForm_delete": {"description": "Delete button of the reminder form."},
+  "reminderForm_deleteTitle": "Delete this reminder?",
+  "@reminderForm_deleteTitle": {"description": "Title of the delete confirmation."},
+  "reminderForm_deleteConfirm": "Delete",
+  "@reminderForm_deleteConfirm": {"description": "Confirm button of the delete confirmation."},
+  "reminderForm_cancel": "Cancel",
+  "@reminderForm_cancel": {"description": "Cancel button of the delete confirmation."},
+  "reminderForm_errorInterval": "Choose 15 to 120 minutes.",
+  "@reminderForm_errorInterval": {"description": "Error of the water interval."},
+  "reminderForm_errorWindow": "The last reminder must be after the first one.",
+  "@reminderForm_errorWindow": {"description": "Error of the water window."},
+  "reminderForm_errorDays": "Choose at least one day.",
+  "@reminderForm_errorDays": {"description": "Error when no weekday is chosen."},
+  "reminderForm_errorTooManyFood": "You can have up to 6 meal reminders.",
+  "@reminderForm_errorTooManyFood": {"description": "Error when a seventh meal reminder is saved."},
+  "reminderForm_errorTooMany": "This would need {count} alarms, and Android allows fewer. Use a longer interval or fewer reminders.",
+  "@reminderForm_errorTooMany": {"description": "Error when the alarm budget is used up.", "placeholders": {"count": {"type": "int"}}},
+  "reminderForm_errorTime": "Choose a time.",
+  "@reminderForm_errorTime": {"description": "Error when a fixed-time reminder has no time."},
+  "notif_itemMissing": "This item no longer exists.",
+  "@notif_itemMissing": {"description": "Message on the home screen after a tap on a notification whose record or reminder is gone."},
+  "reminders_batteryHelp": "If reminders arrive late or not at all, allow Everkept to run in the background: Settings → Apps → Everkept → Battery → Unrestricted (the names differ by phone brand).",
+  "@reminders_batteryHelp": {"description": "Help card at the end of the Reminders list about battery optimisation (EC-NOT-03)."}
+}

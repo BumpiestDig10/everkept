@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Q-63: the FileProvider shares only the app's own hj_tmp folder (the temp
+     folder of 06_SECURITY.md section 7), nothing else. -->
+<paths>
+    <cache-path name="hj_tmp" path="hj_tmp/" />
+</paths>

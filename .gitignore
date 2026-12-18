@@ -1,0 +1,15 @@
+app/build/
+app/.dart_tool/
+app/android/key.properties
+*.jks
+*.keystore
+symbols/
+*.hjbackup
+*.everkept
+*.apk
+*.aab
+.idea/
+*.iml
+app/android/local.properties
+app/android/.gradle/
+third_party/**/.gradle/
